@@ -1,0 +1,246 @@
+/* Bauhaus - 几何图形、功能主义 */
+.dashboard.bauhaus {
+  background: #a8dadc;
+  color: #1d3557;
+  font-family: 'Futura', 'Arial', sans-serif;
+}
+
+.dashboard.bauhaus .sidebar {
+  background: #e63946;
+  box-shadow: none;
+  border-right: none;
+  position: relative;
+}
+
+.dashboard.bauhaus .sidebar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 20px;
+  height: 100%;
+  background: 
+    linear-gradient(180deg, 
+      #1d3557 0%, #1d3557 33%,
+      #f1faee 33%, #f1faee 66%,
+      #457b9d 66%, #457b9d 100%
+    );
+}
+
+.dashboard.bauhaus .sidebar-header {
+  border-bottom: none;
+  color: #f1faee;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.dashboard.bauhaus .nav-item {
+  color: #f1faee;
+  border: none;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  position: relative;
+}
+
+.dashboard.bauhaus .nav-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 10px;
+  height: 10px;
+  background: #1d3557;
+  border-radius: 50%;
+}
+
+.dashboard.bauhaus .nav-item:hover::before {
+  background: #f1faee;
+  width: 15px;
+  height: 15px;
+}
+
+.dashboard.bauhaus .nav-item.active {
+  background: rgba(241, 250, 238, 0.2);
+}
+
+.dashboard.bauhaus .nav-item.active::before {
+  background: #f1faee;
+  width: 20px;
+  height: 20px;
+}
+
+.dashboard.bauhaus .top-navbar {
+  background: #f1faee;
+  border-bottom: 8px solid #1d3557;
+  box-shadow: none;
+}
+
+.dashboard.bauhaus .menu-toggle,
+.dashboard.bauhaus .icon-btn {
+  color: #1d3557;
+  border: 2px solid #1d3557;
+  border-radius: 0;
+}
+
+.dashboard.bauhaus .menu-toggle:hover,
+.dashboard.bauhaus .icon-btn:hover {
+  background: #e63946;
+  color: #f1faee;
+  border-color: #e63946;
+}
+
+.dashboard.bauhaus .navbar-search input {
+  background: #ffffff;
+  border: 2px solid #1d3557;
+  border-radius: 0;
+  color: #1d3557;
+}
+
+.dashboard.bauhaus .user-avatar {
+  background: #457b9d;
+  color: #f1faee;
+  border: 3px solid #1d3557;
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.dashboard.bauhaus .stat-card {
+  background: #f1faee;
+  box-shadow: none;
+  border: 3px solid #1d3557;
+  border-radius: 0;
+  position: relative;
+}
+
+.dashboard.bauhaus .stat-card::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  width: 40px;
+  height: 40px;
+  background: #e63946;
+  border-radius: 50%;
+  border: 3px solid #1d3557;
+}
+
+.dashboard.bauhaus .stat-card:nth-child(2)::before {
+  background: #457b9d;
+}
+
+.dashboard.bauhaus .stat-card:nth-child(3)::before {
+  background: #1d3557;
+}
+
+.dashboard.bauhaus .stat-card:nth-child(4)::before {
+  background: #a8dadc;
+}
+
+.dashboard.bauhaus .chart-card,
+.dashboard.bauhaus .table-section,
+.dashboard.bauhaus .form-section {
+  background: #f1faee;
+  box-shadow: none;
+  border: 3px solid #1d3557;
+  border-radius: 0;
+}
+
+.dashboard.bauhaus .bar {
+  background: #e63946;
+  border: 2px solid #1d3557;
+  border-radius: 0;
+}
+
+.dashboard.bauhaus .bar:nth-child(2n) {
+  background: #457b9d;
+}
+
+.dashboard.bauhaus .bar:nth-child(3n) {
+  background: #1d3557;
+}
+
+.dashboard.bauhaus .pie-segment {
+  background: 
+    conic-gradient(from 0deg, 
+      #e63946 0deg 90deg,
+      #457b9d 90deg 180deg,
+      #1d3557 180deg 270deg,
+      #a8dadc 270deg 360deg
+    );
+  border: 4px solid #1d3557;
+  border-radius: 50%;
+  color: #f1faee;
+  font-weight: 700;
+}
+
+.dashboard.bauhaus .back-button {
+  background: #e63946;
+  color: #f1faee;
+  border: none;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  box-shadow: 4px 4px 0 #1d3557;
+}
+
+.dashboard.bauhaus .back-button:hover {
+  background: #457b9d;
+  box-shadow: 6px 6px 0 #1d3557;
+}
+
+.dashboard.bauhaus .form-group label {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+
+.dashboard.bauhaus .form-group input,
+.dashboard.bauhaus .form-group select,
+.dashboard.bauhaus .form-group textarea {
+  background: #ffffff;
+  border: 2px solid #1d3557;
+  border-radius: 0;
+  color: #1d3557;
+}
+
+.dashboard.bauhaus .btn-primary {
+  background: #e63946;
+  color: #f1faee;
+  border: none;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.dashboard.bauhaus .btn-primary:hover {
+  background: #1d3557;
+}
+
+.dashboard.bauhaus .btn-secondary {
+  background: transparent;
+  color: #1d3557;
+  border: 2px solid #1d3557;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.dashboard.bauhaus .btn-secondary:hover {
+  background: #457b9d;
+  color: #f1faee;
+  border-color: #457b9d;
+}
+
+.dashboard.bauhaus h1,
+.dashboard.bauhaus h3 {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+

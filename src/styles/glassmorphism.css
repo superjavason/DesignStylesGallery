@@ -1,0 +1,136 @@
+/* Glassmorphism - 模糊玻璃感、半透明层 */
+.dashboard.glassmorphism {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+}
+
+.dashboard.glassmorphism .sidebar {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.dashboard.glassmorphism .sidebar-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dashboard.glassmorphism .nav-item {
+  color: #ffffff;
+  border-left: 3px solid transparent;
+}
+
+.dashboard.glassmorphism .nav-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.dashboard.glassmorphism .nav-item.active {
+  background: rgba(255, 255, 255, 0.2);
+  border-left-color: #ffffff;
+}
+
+.dashboard.glassmorphism .top-navbar {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 16px 0 rgba(31, 38, 135, 0.2);
+}
+
+.dashboard.glassmorphism .menu-toggle,
+.dashboard.glassmorphism .icon-btn {
+  color: #ffffff;
+}
+
+.dashboard.glassmorphism .menu-toggle:hover,
+.dashboard.glassmorphism .icon-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.dashboard.glassmorphism .navbar-search input {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  backdrop-filter: blur(10px);
+}
+
+.dashboard.glassmorphism .navbar-search input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.dashboard.glassmorphism .user-avatar {
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard.glassmorphism .stat-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 24px 0 rgba(31, 38, 135, 0.2);
+}
+
+.dashboard.glassmorphism .chart-card,
+.dashboard.glassmorphism .table-section,
+.dashboard.glassmorphism .form-section {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 24px 0 rgba(31, 38, 135, 0.2);
+}
+
+.dashboard.glassmorphism .bar {
+  background: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard.glassmorphism .pie-segment {
+  background: rgba(255, 255, 255, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+}
+
+.dashboard.glassmorphism .back-button {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+}
+
+.dashboard.glassmorphism .back-button:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.dashboard.glassmorphism .form-group input,
+.dashboard.glassmorphism .form-group select,
+.dashboard.glassmorphism .form-group textarea {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  backdrop-filter: blur(10px);
+}
+
+.dashboard.glassmorphism .form-group input::placeholder,
+.dashboard.glassmorphism .form-group textarea::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.dashboard.glassmorphism .btn-primary {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.dashboard.glassmorphism .btn-secondary {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+}
+
+.dashboard.glassmorphism .data-table th,
+.dashboard.glassmorphism .data-table td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+

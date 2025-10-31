@@ -1,0 +1,277 @@
+/* Psychedelic - 迷幻风格：光影扭曲、大胆色彩 */
+.dashboard.psychedelic {
+  background: 
+    radial-gradient(circle at 20% 50%, #ff006e 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, #fb5607 0%, transparent 50%),
+    radial-gradient(circle at 40% 80%, #8338ec 0%, transparent 50%),
+    radial-gradient(circle at 60% 60%, #3a86ff 0%, transparent 50%),
+    linear-gradient(135deg, #ffbe0b 0%, #8338ec 100%);
+  color: #ffbe0b;
+  font-family: 'Brush Script MT', 'Comic Sans MS', cursive;
+  animation: psychedelicPulse 10s ease-in-out infinite;
+}
+
+@keyframes psychedelicPulse {
+  0%, 100% { filter: hue-rotate(0deg) saturate(1); }
+  50% { filter: hue-rotate(30deg) saturate(1.5); }
+}
+
+.dashboard.psychedelic .sidebar {
+  background: 
+    radial-gradient(ellipse at center, rgba(255, 0, 110, 0.3) 0%, transparent 70%),
+    radial-gradient(ellipse at top, rgba(131, 56, 236, 0.3) 0%, transparent 70%),
+    rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(15px);
+  border-right: 3px solid #ff006e;
+  box-shadow: 
+    0 0 40px rgba(255, 0, 110, 0.5),
+    inset -4px 0 20px rgba(255, 190, 11, 0.2);
+  animation: sidebarWave 5s ease-in-out infinite;
+}
+
+@keyframes sidebarWave {
+  0%, 100% { border-right-color: #ff006e; }
+  25% { border-right-color: #fb5607; }
+  50% { border-right-color: #ffbe0b; }
+  75% { border-right-color: #8338ec; }
+}
+
+.dashboard.psychedelic .sidebar-header {
+  border-bottom: 3px solid #ffbe0b;
+  color: #ffbe0b;
+  text-shadow: 
+    0 0 10px #ff006e,
+    0 0 20px #fb5607,
+    0 0 30px #ffbe0b;
+  font-weight: 700;
+  font-size: 1.5rem;
+  animation: textGlow 3s ease-in-out infinite;
+}
+
+@keyframes textGlow {
+  0%, 100% { text-shadow: 0 0 10px #ff006e, 0 0 20px #fb5607, 0 0 30px #ffbe0b; }
+  50% { text-shadow: 0 0 20px #8338ec, 0 0 40px #3a86ff, 0 0 60px #ff006e; }
+}
+
+.dashboard.psychedelic .nav-item {
+  color: #ffffff;
+  border: none;
+  text-shadow: 0 0 10px currentColor;
+  animation: colorShift 8s linear infinite;
+  animation-delay: calc(var(--i, 0) * 0.5s);
+}
+
+@keyframes colorShift {
+  0% { color: #ff006e; }
+  20% { color: #fb5607; }
+  40% { color: #ffbe0b; }
+  60% { color: #3a86ff; }
+  80% { color: #8338ec; }
+  100% { color: #ff006e; }
+}
+
+.dashboard.psychedelic .nav-item:hover {
+  background: 
+    linear-gradient(135deg, rgba(255, 0, 110, 0.3), rgba(131, 56, 236, 0.3));
+  box-shadow: 
+    inset 4px 0 20px rgba(255, 190, 11, 0.5);
+  transform: scale(1.05) rotate(2deg);
+}
+
+.dashboard.psychedelic .nav-item.active {
+  background: 
+    linear-gradient(135deg, rgba(255, 0, 110, 0.5), rgba(131, 56, 236, 0.5));
+  box-shadow: 
+    inset 4px 0 20px rgba(255, 190, 11, 0.8),
+    0 0 30px rgba(255, 0, 110, 0.5);
+}
+
+.dashboard.psychedelic .top-navbar {
+  background: 
+    radial-gradient(ellipse at center, rgba(131, 56, 236, 0.3) 0%, transparent 70%),
+    rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(15px);
+  border-bottom: 3px solid #8338ec;
+  box-shadow: 
+    0 0 30px rgba(131, 56, 236, 0.5);
+  animation: navbarPulse 4s ease-in-out infinite;
+}
+
+@keyframes navbarPulse {
+  0%, 100% { box-shadow: 0 0 30px rgba(131, 56, 236, 0.5); }
+  50% { box-shadow: 0 0 50px rgba(255, 0, 110, 0.7); }
+}
+
+.dashboard.psychedelic .menu-toggle,
+.dashboard.psychedelic .icon-btn {
+  color: #ffbe0b;
+  border: 2px solid #ff006e;
+  background: rgba(0, 0, 0, 0.5);
+  text-shadow: 0 0 10px #ffbe0b;
+  animation: iconSpin 20s linear infinite;
+}
+
+@keyframes iconSpin {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+
+.dashboard.psychedelic .menu-toggle:hover,
+.dashboard.psychedelic .icon-btn:hover {
+  background: rgba(255, 0, 110, 0.3);
+  box-shadow: 
+    0 0 20px rgba(255, 190, 11, 0.8);
+  transform: rotate(360deg);
+}
+
+.dashboard.psychedelic .navbar-search input {
+  background: rgba(0, 0, 0, 0.6);
+  border: 2px solid #3a86ff;
+  color: #ffbe0b;
+  box-shadow: 
+    inset 0 0 20px rgba(58, 134, 255, 0.3),
+    0 0 15px rgba(255, 0, 110, 0.3);
+}
+
+.dashboard.psychedelic .user-avatar {
+  background: 
+    conic-gradient(from 0deg, #ff006e, #fb5607, #ffbe0b, #3a86ff, #8338ec, #ff006e);
+  color: #ffffff;
+  border: 3px solid #ffbe0b;
+  box-shadow: 
+    0 0 30px rgba(255, 190, 11, 0.8);
+  font-weight: 700;
+  animation: avatarSpin 10s linear infinite;
+}
+
+@keyframes avatarSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.dashboard.psychedelic .stat-card {
+  background: 
+    radial-gradient(ellipse at center, rgba(255, 190, 11, 0.2) 0%, transparent 70%),
+    rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  border: 3px solid #fb5607;
+  box-shadow: 
+    0 0 30px rgba(251, 86, 7, 0.5);
+  animation: cardFloat 6s ease-in-out infinite;
+  animation-delay: calc(var(--i, 0) * 0.5s);
+}
+
+@keyframes cardFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+.dashboard.psychedelic .chart-card,
+.dashboard.psychedelic .table-section,
+.dashboard.psychedelic .form-section {
+  background: 
+    radial-gradient(ellipse at center, rgba(131, 56, 236, 0.2) 0%, transparent 70%),
+    rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  border: 3px solid #8338ec;
+  box-shadow: 0 0 30px rgba(131, 56, 236, 0.5);
+}
+
+.dashboard.psychedelic .bar {
+  background: 
+    linear-gradient(180deg, #ff006e, #8338ec);
+  box-shadow: 
+    0 0 20px rgba(255, 0, 110, 0.6);
+  animation: barPulse 2s ease-in-out infinite;
+  animation-delay: calc(var(--i, 0) * 0.2s);
+}
+
+@keyframes barPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.dashboard.psychedelic .pie-segment {
+  background: 
+    conic-gradient(from 0deg, 
+      #ff006e 0deg 72deg,
+      #fb5607 72deg 144deg,
+      #ffbe0b 144deg 216deg,
+      #3a86ff 216deg 288deg,
+      #8338ec 288deg 360deg
+    );
+  border: 4px solid #ffffff;
+  box-shadow: 
+    0 0 40px rgba(255, 0, 110, 0.8),
+    inset 0 0 30px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  font-weight: 700;
+  text-shadow: 
+    0 0 10px #000000,
+    0 0 20px currentColor;
+  animation: segmentRotate 20s linear infinite;
+}
+
+@keyframes segmentRotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.dashboard.psychedelic .back-button {
+  background: 
+    linear-gradient(135deg, #ff006e, #8338ec);
+  color: #ffffff;
+  border: 3px solid #ffbe0b;
+  box-shadow: 
+    0 0 25px rgba(255, 190, 11, 0.6);
+  text-shadow: 
+    0 0 10px #000000;
+  font-weight: 700;
+  animation: buttonWobble 4s ease-in-out infinite;
+}
+
+@keyframes buttonWobble {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px) rotate(-2deg); }
+  75% { transform: translateX(10px) rotate(2deg); }
+}
+
+.dashboard.psychedelic .form-group input,
+.dashboard.psychedelic .form-group select,
+.dashboard.psychedelic .form-group textarea {
+  background: rgba(0, 0, 0, 0.6);
+  border: 2px solid #3a86ff;
+  color: #ffbe0b;
+  box-shadow: inset 0 0 15px rgba(58, 134, 255, 0.3);
+}
+
+.dashboard.psychedelic .btn-primary {
+  background: 
+    linear-gradient(135deg, #ff006e, #fb5607, #ffbe0b);
+  color: #ffffff;
+  border: 3px solid #ffffff;
+  box-shadow: 
+    0 0 25px rgba(255, 0, 110, 0.6);
+  text-shadow: 
+    0 0 10px #000000;
+  font-weight: 700;
+}
+
+.dashboard.psychedelic .btn-secondary {
+  background: rgba(0, 0, 0, 0.6);
+  color: #ffbe0b;
+  border: 3px solid #8338ec;
+  box-shadow: 0 0 20px rgba(131, 56, 236, 0.5);
+  font-weight: 700;
+}
+
+.dashboard.psychedelic h1,
+.dashboard.psychedelic h3 {
+  color: #ffbe0b;
+  text-shadow: 
+    0 0 10px #ff006e,
+    0 0 20px #fb5607,
+    0 0 30px #ffbe0b;
+  font-weight: 700;
+}
+

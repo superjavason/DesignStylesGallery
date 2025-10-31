@@ -1,0 +1,188 @@
+/* Retro / Vaporwave - 90年代怀旧感、霓虹、渐变 */
+.dashboard.retro---vaporwave {
+  background: 
+    linear-gradient(135deg, 
+      #ff71ce 0%, 
+      #01cdfe 25%, 
+      #05ffa1 50%, 
+      #b967ff 75%, 
+      #fffb96 100%
+    );
+  color: #b967ff;
+  font-family: 'Comic Sans MS', cursive;
+}
+
+.dashboard.retro---vaporwave .sidebar {
+  background: rgba(255, 113, 206, 0.3);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 40px rgba(255, 113, 206, 0.5);
+  border-right: 2px solid #ff71ce;
+}
+
+.dashboard.retro---vaporwave .sidebar-header {
+  border-bottom: 2px solid #01cdfe;
+  color: #fffb96;
+  text-shadow: 
+    0 0 10px #ff71ce,
+    0 0 20px #ff71ce,
+    0 0 30px #ff71ce;
+}
+
+.dashboard.retro---vaporwave .nav-item {
+  color: #fffb96;
+  text-shadow: 0 0 10px #b967ff;
+  border-left: 3px solid transparent;
+}
+
+.dashboard.retro---vaporwave .nav-item:hover {
+  background: rgba(255, 113, 206, 0.3);
+  text-shadow: 
+    0 0 10px #ff71ce,
+    0 0 20px #ff71ce;
+}
+
+.dashboard.retro---vaporwave .nav-item.active {
+  background: rgba(1, 205, 254, 0.3);
+  border-left-color: #01cdfe;
+  box-shadow: 0 0 20px rgba(1, 205, 254, 0.5);
+}
+
+.dashboard.retro---vaporwave .top-navbar {
+  background: rgba(185, 103, 255, 0.3);
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid #b967ff;
+  box-shadow: 0 0 30px rgba(185, 103, 255, 0.4);
+  color: #fffb96;
+}
+
+.dashboard.retro---vaporwave .menu-toggle,
+.dashboard.retro---vaporwave .icon-btn {
+  color: #fffb96;
+  text-shadow: 0 0 10px #ff71ce;
+}
+
+.dashboard.retro---vaporwave .menu-toggle:hover,
+.dashboard.retro---vaporwave .icon-btn:hover {
+  background: rgba(255, 113, 206, 0.4);
+  box-shadow: 0 0 15px #ff71ce;
+}
+
+.dashboard.retro---vaporwave .navbar-search input {
+  background: rgba(255, 251, 150, 0.2);
+  border: 2px solid #fffb96;
+  color: #b967ff;
+  box-shadow: 0 0 15px rgba(255, 251, 150, 0.3);
+}
+
+.dashboard.retro---vaporwave .navbar-search input::placeholder {
+  color: rgba(185, 103, 255, 0.7);
+}
+
+.dashboard.retro---vaporwave .user-avatar {
+  background: linear-gradient(135deg, #ff71ce, #01cdfe);
+  color: #ffffff;
+  border: 2px solid #fffb96;
+  box-shadow: 0 0 20px rgba(255, 113, 206, 0.6);
+}
+
+.dashboard.retro---vaporwave .stat-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 2px solid #ff71ce;
+  box-shadow: 
+    0 0 20px rgba(255, 113, 206, 0.4),
+    inset 0 0 20px rgba(255, 113, 206, 0.2);
+}
+
+.dashboard.retro---vaporwave .stat-card:nth-child(2) {
+  border-color: #01cdfe;
+  box-shadow: 
+    0 0 20px rgba(1, 205, 254, 0.4),
+    inset 0 0 20px rgba(1, 205, 254, 0.2);
+}
+
+.dashboard.retro---vaporwave .stat-card:nth-child(3) {
+  border-color: #05ffa1;
+  box-shadow: 
+    0 0 20px rgba(5, 255, 161, 0.4),
+    inset 0 0 20px rgba(5, 255, 161, 0.2);
+}
+
+.dashboard.retro---vaporwave .stat-card:nth-child(4) {
+  border-color: #fffb96;
+  box-shadow: 
+    0 0 20px rgba(255, 251, 150, 0.4),
+    inset 0 0 20px rgba(255, 251, 150, 0.2);
+}
+
+.dashboard.retro---vaporwave .chart-card,
+.dashboard.retro---vaporwave .table-section,
+.dashboard.retro---vaporwave .form-section {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 2px solid #b967ff;
+  box-shadow: 0 0 30px rgba(185, 103, 255, 0.3);
+}
+
+.dashboard.retro---vaporwave .bar {
+  background: linear-gradient(180deg, #ff71ce, #b967ff);
+  box-shadow: 0 0 15px #ff71ce;
+}
+
+.dashboard.retro---vaporwave .bar:nth-child(even) {
+  background: linear-gradient(180deg, #01cdfe, #05ffa1);
+  box-shadow: 0 0 15px #01cdfe;
+}
+
+.dashboard.retro---vaporwave .pie-segment {
+  background: linear-gradient(135deg, #ff71ce, #01cdfe, #05ffa1);
+  border: 3px solid #fffb96;
+  box-shadow: 0 0 30px rgba(255, 113, 206, 0.6);
+  color: #ffffff;
+  text-shadow: 0 0 10px #000000;
+}
+
+.dashboard.retro---vaporwave .back-button {
+  background: rgba(255, 113, 206, 0.3);
+  color: #fffb96;
+  border: 2px solid #ff71ce;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(255, 113, 206, 0.4);
+  text-shadow: 0 0 10px #b967ff;
+}
+
+.dashboard.retro---vaporwave .back-button:hover {
+  background: rgba(1, 205, 254, 0.4);
+  border-color: #01cdfe;
+  box-shadow: 0 0 30px rgba(1, 205, 254, 0.6);
+}
+
+.dashboard.retro---vaporwave .form-group input,
+.dashboard.retro---vaporwave .form-group select,
+.dashboard.retro---vaporwave .form-group textarea {
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid #fffb96;
+  color: #b967ff;
+  backdrop-filter: blur(5px);
+}
+
+.dashboard.retro---vaporwave .btn-primary {
+  background: linear-gradient(135deg, #ff71ce, #b967ff);
+  color: #ffffff;
+  border: 2px solid #fffb96;
+  box-shadow: 0 0 20px rgba(255, 113, 206, 0.6);
+  text-shadow: 0 0 10px #000000;
+}
+
+.dashboard.retro---vaporwave .btn-primary:hover {
+  box-shadow: 0 0 30px rgba(255, 113, 206, 0.8);
+}
+
+.dashboard.retro---vaporwave .btn-secondary {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fffb96;
+  border: 2px solid #01cdfe;
+  backdrop-filter: blur(10px);
+  text-shadow: 0 0 5px #b967ff;
+}
+

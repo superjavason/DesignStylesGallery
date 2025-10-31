@@ -1,0 +1,187 @@
+/* Hyper-minimalism - 超极简，大量留白 */
+.dashboard.hyper-minimalism {
+  background: #ffffff;
+  color: #000000;
+  font-family: 'Helvetica Neue', sans-serif;
+  letter-spacing: 0.05em;
+}
+
+.dashboard.hyper-minimalism .sidebar {
+  background: #ffffff;
+  box-shadow: none;
+  border-right: 1px solid #f5f5f5;
+}
+
+.dashboard.hyper-minimalism .sidebar-header {
+  border-bottom: 1px solid #f5f5f5;
+  padding: 3rem 1.5rem;
+}
+
+.dashboard.hyper-minimalism .sidebar-header h2 {
+  font-weight: 300;
+  font-size: 0.875rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.dashboard.hyper-minimalism .nav-item {
+  color: #000000;
+  border: none;
+  padding: 1.5rem 1.5rem;
+  font-weight: 300;
+  font-size: 0.875rem;
+}
+
+.dashboard.hyper-minimalism .nav-item:hover {
+  background: #fafafa;
+}
+
+.dashboard.hyper-minimalism .nav-item.active {
+  background: transparent;
+  font-weight: 400;
+}
+
+.dashboard.hyper-minimalism .top-navbar {
+  background: #ffffff;
+  border-bottom: 1px solid #f5f5f5;
+  box-shadow: none;
+  padding: 2rem 2rem;
+}
+
+.dashboard.hyper-minimalism .menu-toggle,
+.dashboard.hyper-minimalism .icon-btn {
+  color: #000000;
+  font-weight: 200;
+  font-size: 1.5rem;
+}
+
+.dashboard.hyper-minimalism .menu-toggle:hover,
+.dashboard.hyper-minimalism .icon-btn:hover {
+  background: transparent;
+  opacity: 0.5;
+}
+
+.dashboard.hyper-minimalism .navbar-search input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #000000;
+  border-radius: 0;
+  color: #000000;
+  padding: 0.5rem 0;
+  font-weight: 300;
+}
+
+.dashboard.hyper-minimalism .user-avatar {
+  background: #000000;
+  color: #ffffff;
+  font-weight: 300;
+}
+
+.dashboard.hyper-minimalism .page-content {
+  padding: 4rem;
+}
+
+.dashboard.hyper-minimalism .stat-card {
+  background: transparent;
+  box-shadow: none;
+  border: 1px solid #f5f5f5;
+  padding: 3rem 2rem;
+}
+
+.dashboard.hyper-minimalism .stat-label {
+  font-weight: 300;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.dashboard.hyper-minimalism .stat-value {
+  font-weight: 200;
+  font-size: 3rem;
+}
+
+.dashboard.hyper-minimalism .chart-card,
+.dashboard.hyper-minimalism .table-section,
+.dashboard.hyper-minimalism .form-section {
+  background: transparent;
+  box-shadow: none;
+  border: 1px solid #f5f5f5;
+  padding: 3rem 2rem;
+}
+
+.dashboard.hyper-minimalism .bar {
+  background: #000000;
+}
+
+.dashboard.hyper-minimalism .pie-segment {
+  background: transparent;
+  border: 1px solid #000000;
+  color: #000000;
+  font-weight: 200;
+}
+
+.dashboard.hyper-minimalism .back-button {
+  background: transparent;
+  color: #000000;
+  border: 1px solid #000000;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  padding: 1rem 2rem;
+}
+
+.dashboard.hyper-minimalism .back-button:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.dashboard.hyper-minimalism .form-group label {
+  font-weight: 300;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 1rem;
+}
+
+.dashboard.hyper-minimalism .form-group input,
+.dashboard.hyper-minimalism .form-group select,
+.dashboard.hyper-minimalism .form-group textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #000000;
+  border-radius: 0;
+  color: #000000;
+  font-weight: 300;
+  padding: 0.75rem 0;
+}
+
+.dashboard.hyper-minimalism .btn-primary {
+  background: #000000;
+  color: #ffffff;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  padding: 1rem 3rem;
+}
+
+.dashboard.hyper-minimalism .btn-primary:hover {
+  background: #333333;
+}
+
+.dashboard.hyper-minimalism .btn-secondary {
+  background: transparent;
+  color: #000000;
+  border: 1px solid #000000;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  padding: 1rem 3rem;
+}
+
+.dashboard.hyper-minimalism .btn-secondary:hover {
+  background: #fafafa;
+}
+
+.dashboard.hyper-minimalism h1,
+.dashboard.hyper-minimalism h3 {
+  font-weight: 300;
+  letter-spacing: 0.05em;
+}
+

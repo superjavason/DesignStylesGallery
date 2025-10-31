@@ -1,0 +1,140 @@
+/* Flat Design - 无深度、强调色块与简单图标 */
+.dashboard.flat-design {
+  background: #ecf0f1;
+  color: #2c3e50;
+}
+
+.dashboard.flat-design .sidebar {
+  background: #34495e;
+  box-shadow: none;
+}
+
+.dashboard.flat-design .sidebar-header {
+  border-bottom: none;
+  color: #ecf0f1;
+}
+
+.dashboard.flat-design .nav-item {
+  color: #ecf0f1;
+  border-left: 3px solid transparent;
+}
+
+.dashboard.flat-design .nav-item:hover {
+  background: #2c3e50;
+}
+
+.dashboard.flat-design .nav-item.active {
+  background: #2c3e50;
+  border-left-color: #3498db;
+}
+
+.dashboard.flat-design .top-navbar {
+  background: #ffffff;
+  border-bottom: none;
+  box-shadow: none;
+}
+
+.dashboard.flat-design .menu-toggle,
+.dashboard.flat-design .icon-btn {
+  color: #2c3e50;
+}
+
+.dashboard.flat-design .menu-toggle:hover,
+.dashboard.flat-design .icon-btn:hover {
+  background: #ecf0f1;
+}
+
+.dashboard.flat-design .navbar-search input {
+  background: #ecf0f1;
+  border: none;
+  color: #2c3e50;
+}
+
+.dashboard.flat-design .user-avatar {
+  background: #3498db;
+  color: #ffffff;
+}
+
+.dashboard.flat-design .stat-card {
+  background: #ffffff;
+  box-shadow: none;
+  border-left: 4px solid #3498db;
+}
+
+.dashboard.flat-design .stat-card:nth-child(2) {
+  border-left-color: #2ecc71;
+}
+
+.dashboard.flat-design .stat-card:nth-child(3) {
+  border-left-color: #e74c3c;
+}
+
+.dashboard.flat-design .stat-card:nth-child(4) {
+  border-left-color: #f39c12;
+}
+
+.dashboard.flat-design .chart-card,
+.dashboard.flat-design .table-section,
+.dashboard.flat-design .form-section {
+  background: #ffffff;
+  box-shadow: none;
+}
+
+.dashboard.flat-design .bar {
+  background: #3498db;
+}
+
+.dashboard.flat-design .bar:nth-child(even) {
+  background: #2ecc71;
+}
+
+.dashboard.flat-design .pie-segment {
+  background: #3498db;
+  color: #ffffff;
+}
+
+.dashboard.flat-design .back-button {
+  background: transparent;
+  color: #3498db;
+  border: 2px solid #3498db;
+}
+
+.dashboard.flat-design .back-button:hover {
+  background: #3498db;
+  color: #ffffff;
+}
+
+.dashboard.flat-design .form-group input,
+.dashboard.flat-design .form-group select,
+.dashboard.flat-design .form-group textarea {
+  background: #ffffff;
+  border: 2px solid #ecf0f1;
+  color: #2c3e50;
+}
+
+.dashboard.flat-design .form-group input:focus,
+.dashboard.flat-design .form-group select:focus,
+.dashboard.flat-design .form-group textarea:focus {
+  border-color: #3498db;
+}
+
+.dashboard.flat-design .btn-primary {
+  background: #3498db;
+  color: #ffffff;
+}
+
+.dashboard.flat-design .btn-primary:hover {
+  background: #2980b9;
+}
+
+.dashboard.flat-design .btn-secondary {
+  background: transparent;
+  color: #7f8c8d;
+  border: 2px solid #7f8c8d;
+}
+
+.dashboard.flat-design .btn-secondary:hover {
+  background: #7f8c8d;
+  color: #ffffff;
+}
+

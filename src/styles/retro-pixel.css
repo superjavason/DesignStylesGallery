@@ -1,0 +1,254 @@
+/* Retro Pixel-Art - 像素化 UI 元素＋8-bit */
+.dashboard.retro-pixel-art {
+  background: 
+    repeating-conic-gradient(#2d3436 0% 25%, #636e72 0% 50%) 
+    50% / 20px 20px;
+  color: #dfe6e9;
+  font-family: 'Courier New', 'Press Start 2P', monospace;
+  image-rendering: pixelated;
+}
+
+.dashboard.retro-pixel-art * {
+  image-rendering: pixelated;
+}
+
+.dashboard.retro-pixel-art .sidebar {
+  background: 
+    repeating-conic-gradient(#00b894 0% 25%, #00cec9 0% 50%) 
+    50% / 10px 10px;
+  box-shadow: 
+    8px 0 0 #fdcb6e,
+    16px 0 0 #d63031;
+  border-right: 4px solid #000000;
+}
+
+.dashboard.retro-pixel-art .sidebar-header {
+  border-bottom: 4px solid #000000;
+  color: #000000;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+
+.dashboard.retro-pixel-art .nav-item {
+  color: #000000;
+  border: none;
+  margin: 0.5rem;
+  padding: 1rem;
+  border: 2px solid #000000;
+  background: #dfe6e9;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.dashboard.retro-pixel-art .nav-item:hover {
+  background: #fdcb6e;
+  box-shadow: 
+    inset -2px -2px 0 #000000,
+    inset 2px 2px 0 #ffeaa7;
+}
+
+.dashboard.retro-pixel-art .nav-item.active {
+  background: #d63031;
+  color: #ffffff;
+  box-shadow: 
+    inset 4px 4px 0 #000000;
+}
+
+.dashboard.retro-pixel-art .top-navbar {
+  background: 
+    repeating-conic-gradient(#fdcb6e 0% 25%, #ffeaa7 0% 50%) 
+    50% / 10px 10px;
+  border-bottom: 4px solid #000000;
+  box-shadow: 
+    0 4px 0 #d63031;
+  color: #000000;
+}
+
+.dashboard.retro-pixel-art .menu-toggle,
+.dashboard.retro-pixel-art .icon-btn {
+  color: #000000;
+  background: #dfe6e9;
+  border: 3px solid #000000;
+  border-radius: 0;
+  font-weight: 900;
+  box-shadow: 
+    inset -2px -2px 0 #636e72;
+}
+
+.dashboard.retro-pixel-art .menu-toggle:hover,
+.dashboard.retro-pixel-art .icon-btn:hover {
+  background: #00b894;
+  box-shadow: 
+    inset 2px 2px 0 #000000;
+}
+
+.dashboard.retro-pixel-art .navbar-search input {
+  background: #2d3436;
+  border: 3px solid #000000;
+  border-radius: 0;
+  color: #00b894;
+  font-weight: 700;
+  box-shadow: 
+    inset 3px 3px 0 #000000;
+}
+
+.dashboard.retro-pixel-art .navbar-search input::placeholder {
+  color: #636e72;
+}
+
+.dashboard.retro-pixel-art .user-avatar {
+  background: 
+    repeating-conic-gradient(#d63031 0% 25%, #ff7675 0% 50%) 
+    50% / 8px 8px;
+  color: #ffffff;
+  border: 3px solid #000000;
+  border-radius: 0;
+  font-weight: 900;
+  box-shadow: 
+    4px 4px 0 #000000;
+}
+
+.dashboard.retro-pixel-art .stat-card {
+  background: #dfe6e9;
+  box-shadow: 
+    8px 8px 0 #000000;
+  border: 4px solid #000000;
+  border-radius: 0;
+  position: relative;
+}
+
+.dashboard.retro-pixel-art .stat-card::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  right: 4px;
+  bottom: 4px;
+  border: 2px dashed #636e72;
+  pointer-events: none;
+}
+
+.dashboard.retro-pixel-art .stat-card:hover {
+  background: #fdcb6e;
+  transform: translate(-4px, -4px);
+  box-shadow: 
+    12px 12px 0 #000000;
+}
+
+.dashboard.retro-pixel-art .chart-card,
+.dashboard.retro-pixel-art .table-section,
+.dashboard.retro-pixel-art .form-section {
+  background: #dfe6e9;
+  box-shadow: 
+    10px 10px 0 #000000;
+  border: 5px solid #000000;
+  border-radius: 0;
+}
+
+.dashboard.retro-pixel-art .bar {
+  background: 
+    repeating-linear-gradient(
+      0deg,
+      #00b894,
+      #00b894 4px,
+      #00cec9 4px,
+      #00cec9 8px
+    );
+  border: 3px solid #000000;
+  border-radius: 0;
+  box-shadow: 
+    inset -2px -2px 0 #00a383;
+}
+
+.dashboard.retro-pixel-art .bar:nth-child(even) {
+  background: 
+    repeating-linear-gradient(
+      0deg,
+      #fdcb6e,
+      #fdcb6e 4px,
+      #ffeaa7 4px,
+      #ffeaa7 8px
+    );
+}
+
+.dashboard.retro-pixel-art .pie-segment {
+  background: 
+    repeating-conic-gradient(#00b894 0% 12.5%, #fdcb6e 0% 25%, #d63031 0% 37.5%, #00b894 0% 50%) 
+    50% / 16px 16px;
+  border: 5px solid #000000;
+  border-radius: 0;
+  color: #ffffff;
+  font-weight: 900;
+  box-shadow: 
+    8px 8px 0 #000000;
+  text-shadow: 2px 2px 0 #000000;
+}
+
+.dashboard.retro-pixel-art .back-button {
+  background: #00b894;
+  color: #ffffff;
+  border: none;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 0.75rem;
+  box-shadow: 
+    6px 6px 0 #000000;
+  border: 3px solid #000000;
+}
+
+.dashboard.retro-pixel-art .back-button:hover {
+  background: #d63031;
+  box-shadow: 
+    8px 8px 0 #000000;
+}
+
+.dashboard.retro-pixel-art .form-group input,
+.dashboard.retro-pixel-art .form-group select,
+.dashboard.retro-pixel-art .form-group textarea {
+  background: #2d3436;
+  border: 3px solid #000000;
+  border-radius: 0;
+  color: #dfe6e9;
+  font-weight: 700;
+  box-shadow: 
+    inset 3px 3px 0 #000000;
+}
+
+.dashboard.retro-pixel-art .btn-primary {
+  background: #d63031;
+  color: #ffffff;
+  border: 3px solid #000000;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 0.75rem;
+  box-shadow: 
+    5px 5px 0 #000000;
+}
+
+.dashboard.retro-pixel-art .btn-primary:hover {
+  background: #ff7675;
+  box-shadow: 
+    7px 7px 0 #000000;
+}
+
+.dashboard.retro-pixel-art .btn-secondary {
+  background: #fdcb6e;
+  color: #000000;
+  border: 3px solid #000000;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 0.75rem;
+}
+
+.dashboard.retro-pixel-art h1,
+.dashboard.retro-pixel-art h3 {
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #000000;
+  text-shadow: 2px 2px 0 #00b894;
+}
+

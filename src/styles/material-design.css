@@ -1,0 +1,142 @@
+/* Material Design - 谷歌体系，平面＋层次＋阴影 */
+.dashboard.material-design {
+  background: #fafafa;
+  color: #212121;
+}
+
+.dashboard.material-design .sidebar {
+  background: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard.material-design .sidebar-header {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  color: #2196F3;
+}
+
+.dashboard.material-design .nav-item {
+  color: #616161;
+  border-left: 3px solid transparent;
+}
+
+.dashboard.material-design .nav-item:hover {
+  background: rgba(33, 150, 243, 0.08);
+}
+
+.dashboard.material-design .nav-item.active {
+  background: rgba(33, 150, 243, 0.12);
+  border-left-color: #2196F3;
+  color: #2196F3;
+}
+
+.dashboard.material-design .top-navbar {
+  background: #ffffff;
+  border-bottom: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard.material-design .menu-toggle,
+.dashboard.material-design .icon-btn {
+  color: #616161;
+  border-radius: 50%;
+}
+
+.dashboard.material-design .menu-toggle:hover,
+.dashboard.material-design .icon-btn:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.dashboard.material-design .navbar-search input {
+  background: #f5f5f5;
+  border: none;
+  color: #212121;
+}
+
+.dashboard.material-design .navbar-search input:focus {
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard.material-design .user-avatar {
+  background: #2196F3;
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.dashboard.material-design .stat-card {
+  background: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard.material-design .stat-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12), 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard.material-design .chart-card,
+.dashboard.material-design .table-section,
+.dashboard.material-design .form-section {
+  background: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard.material-design .bar {
+  background: #2196F3;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard.material-design .pie-segment {
+  background: #2196F3;
+  color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.dashboard.material-design .back-button {
+  background: transparent;
+  color: #2196F3;
+  border: 2px solid #2196F3;
+  box-shadow: none;
+}
+
+.dashboard.material-design .back-button:hover {
+  background: rgba(33, 150, 243, 0.08);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard.material-design .form-group input,
+.dashboard.material-design .form-group select,
+.dashboard.material-design .form-group textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+  border-radius: 0;
+  color: #212121;
+}
+
+.dashboard.material-design .form-group input:focus,
+.dashboard.material-design .form-group select:focus,
+.dashboard.material-design .form-group textarea:focus {
+  border-bottom-color: #2196F3;
+}
+
+.dashboard.material-design .btn-primary {
+  background: #2196F3;
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.dashboard.material-design .btn-primary:hover {
+  background: #1976D2;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+.dashboard.material-design .btn-secondary {
+  background: transparent;
+  color: #2196F3;
+  border: 2px solid #2196F3;
+  box-shadow: none;
+}
+
+.dashboard.material-design .btn-secondary:hover {
+  background: rgba(33, 150, 243, 0.08);
+}
+

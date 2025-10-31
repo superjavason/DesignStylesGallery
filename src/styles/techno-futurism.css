@@ -1,0 +1,185 @@
+/* Techno-Futurism - 超未来感：蓝紫渐变 */
+.dashboard.techno-futurism {
+  background: 
+    radial-gradient(ellipse at top, #4361ee 0%, #000814 50%, #000814 100%);
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+}
+
+.dashboard.techno-futurism .sidebar {
+  background: rgba(0, 8, 20, 0.7);
+  backdrop-filter: blur(15px);
+  border-right: 1px solid rgba(67, 97, 238, 0.3);
+  box-shadow: 
+    0 0 30px rgba(67, 97, 238, 0.2),
+    inset 0 0 20px rgba(114, 9, 183, 0.1);
+}
+
+.dashboard.techno-futurism .sidebar-header {
+  border-bottom: 1px solid rgba(58, 12, 163, 0.5);
+  color: #4361ee;
+  text-shadow: 0 0 15px rgba(67, 97, 238, 0.8);
+}
+
+.dashboard.techno-futurism .nav-item {
+  color: rgba(255, 255, 255, 0.8);
+  border-left: 2px solid transparent;
+  position: relative;
+}
+
+.dashboard.techno-futurism .nav-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, transparent, #4361ee, transparent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.dashboard.techno-futurism .nav-item:hover {
+  background: rgba(67, 97, 238, 0.15);
+}
+
+.dashboard.techno-futurism .nav-item:hover::before {
+  opacity: 1;
+}
+
+.dashboard.techno-futurism .nav-item.active {
+  background: rgba(114, 9, 183, 0.2);
+  border-left-color: #7209b7;
+  box-shadow: inset 4px 0 15px rgba(114, 9, 183, 0.4);
+  color: #ffffff;
+}
+
+.dashboard.techno-futurism .top-navbar {
+  background: rgba(0, 8, 20, 0.8);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(67, 97, 238, 0.3);
+  box-shadow: 0 4px 20px rgba(67, 97, 238, 0.15);
+}
+
+.dashboard.techno-futurism .menu-toggle,
+.dashboard.techno-futurism .icon-btn {
+  color: #ffffff;
+  border: 1px solid rgba(67, 97, 238, 0.4);
+}
+
+.dashboard.techno-futurism .menu-toggle:hover,
+.dashboard.techno-futurism .icon-btn:hover {
+  background: rgba(67, 97, 238, 0.2);
+  box-shadow: 0 0 15px rgba(67, 97, 238, 0.4);
+}
+
+.dashboard.techno-futurism .navbar-search input {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(67, 97, 238, 0.4);
+  color: #ffffff;
+  backdrop-filter: blur(10px);
+}
+
+.dashboard.techno-futurism .navbar-search input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.techno-futurism .user-avatar {
+  background: linear-gradient(135deg, #4361ee, #7209b7, #3a0ca3);
+  border: 2px solid rgba(67, 97, 238, 0.6);
+  box-shadow: 0 0 20px rgba(114, 9, 183, 0.6);
+}
+
+.dashboard.techno-futurism .stat-card {
+  background: rgba(0, 8, 20, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(67, 97, 238, 0.3);
+  box-shadow: 0 8px 30px rgba(67, 97, 238, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard.techno-futurism .stat-card::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: 
+    linear-gradient(45deg, transparent, rgba(67, 97, 238, 0.1), transparent);
+  animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%) translateY(-100%); }
+  100% { transform: translateX(100%) translateY(100%); }
+}
+
+.dashboard.techno-futurism .chart-card,
+.dashboard.techno-futurism .table-section,
+.dashboard.techno-futurism .form-section {
+  background: rgba(0, 8, 20, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(67, 97, 238, 0.3);
+  box-shadow: 0 8px 30px rgba(67, 97, 238, 0.2);
+}
+
+.dashboard.techno-futurism .bar {
+  background: linear-gradient(180deg, #4361ee, #3a0ca3);
+  box-shadow: 0 0 15px rgba(67, 97, 238, 0.6);
+}
+
+.dashboard.techno-futurism .pie-segment {
+  background: linear-gradient(135deg, #4361ee, #7209b7, #3a0ca3);
+  border: 2px solid rgba(67, 97, 238, 0.6);
+  box-shadow: 0 0 30px rgba(114, 9, 183, 0.5);
+  color: #ffffff;
+}
+
+.dashboard.techno-futurism .back-button {
+  background: rgba(0, 8, 20, 0.6);
+  color: #ffffff;
+  border: 2px solid #4361ee;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(67, 97, 238, 0.4);
+  text-shadow: 0 0 10px rgba(67, 97, 238, 0.6);
+}
+
+.dashboard.techno-futurism .back-button:hover {
+  background: rgba(67, 97, 238, 0.3);
+  box-shadow: 0 0 30px rgba(67, 97, 238, 0.6);
+}
+
+.dashboard.techno-futurism .form-group input,
+.dashboard.techno-futurism .form-group select,
+.dashboard.techno-futurism .form-group textarea {
+  background: rgba(0, 8, 20, 0.6);
+  border: 1px solid rgba(67, 97, 238, 0.4);
+  color: #ffffff;
+  backdrop-filter: blur(5px);
+}
+
+.dashboard.techno-futurism .btn-primary {
+  background: linear-gradient(135deg, #4361ee, #3a0ca3);
+  color: #ffffff;
+  border: 1px solid rgba(67, 97, 238, 0.6);
+  box-shadow: 0 0 20px rgba(67, 97, 238, 0.5);
+}
+
+.dashboard.techno-futurism .btn-primary:hover {
+  box-shadow: 0 0 30px rgba(67, 97, 238, 0.8);
+}
+
+.dashboard.techno-futurism .btn-secondary {
+  background: rgba(0, 8, 20, 0.6);
+  color: #4361ee;
+  border: 2px solid #4361ee;
+  backdrop-filter: blur(10px);
+}
+
+.dashboard.techno-futurism h1,
+.dashboard.techno-futurism h3 {
+  text-shadow: 0 0 15px rgba(67, 97, 238, 0.5);
+}
+

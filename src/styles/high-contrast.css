@@ -1,0 +1,238 @@
+/* High-Contrast Modern - 极高对比度 */
+.dashboard.high-contrast-modern {
+  background: #ffffff;
+  color: #000000;
+  font-family: 'Arial Black', 'Helvetica Neue', sans-serif;
+}
+
+.dashboard.high-contrast-modern .sidebar {
+  background: #000000;
+  box-shadow: none;
+  border-right: 4px solid #000000;
+}
+
+.dashboard.high-contrast-modern .sidebar-header {
+  border-bottom: 4px solid #ffffff;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 1.5rem;
+}
+
+.dashboard.high-contrast-modern .nav-item {
+  color: #ffffff;
+  border: none;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 1.125rem;
+  padding: 1.5rem 1.5rem;
+}
+
+.dashboard.high-contrast-modern .nav-item:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+.dashboard.high-contrast-modern .nav-item.active {
+  background: #ff0000;
+  color: #ffffff;
+}
+
+.dashboard.high-contrast-modern .top-navbar {
+  background: #ffffff;
+  border-bottom: 4px solid #000000;
+  box-shadow: none;
+}
+
+.dashboard.high-contrast-modern .menu-toggle,
+.dashboard.high-contrast-modern .icon-btn {
+  color: #000000;
+  border: 3px solid #000000;
+  border-radius: 0;
+  font-weight: 900;
+  font-size: 1.5rem;
+}
+
+.dashboard.high-contrast-modern .menu-toggle:hover,
+.dashboard.high-contrast-modern .icon-btn:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.dashboard.high-contrast-modern .navbar-search input {
+  background: #ffffff;
+  border: 3px solid #000000;
+  border-radius: 0;
+  color: #000000;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.dashboard.high-contrast-modern .user-avatar {
+  background: #000000;
+  color: #ffffff;
+  border: 3px solid #000000;
+  border-radius: 0;
+  font-weight: 900;
+  font-size: 1.25rem;
+}
+
+.dashboard.high-contrast-modern .page-content {
+  padding: 3rem;
+}
+
+.dashboard.high-contrast-modern .stat-card {
+  background: #ffffff;
+  box-shadow: none;
+  border: 4px solid #000000;
+  border-radius: 0;
+  padding: 2.5rem 2rem;
+}
+
+.dashboard.high-contrast-modern .stat-label {
+  font-size: 1rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.dashboard.high-contrast-modern .stat-value {
+  font-size: 3.5rem;
+  font-weight: 900;
+}
+
+.dashboard.high-contrast-modern .stat-card:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.dashboard.high-contrast-modern .chart-card,
+.dashboard.high-contrast-modern .table-section,
+.dashboard.high-contrast-modern .form-section {
+  background: #ffffff;
+  box-shadow: none;
+  border: 4px solid #000000;
+  border-radius: 0;
+  padding: 2.5rem 2rem;
+}
+
+.dashboard.high-contrast-modern .bar {
+  background: #000000;
+  border: none;
+  border-radius: 0;
+}
+
+.dashboard.high-contrast-modern .bar:nth-child(2n) {
+  background: #ff0000;
+}
+
+.dashboard.high-contrast-modern .pie-segment {
+  background: #000000;
+  border: 4px solid #000000;
+  border-radius: 0;
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 2rem;
+}
+
+.dashboard.high-contrast-modern .back-button {
+  background: #000000;
+  color: #ffffff;
+  border: none;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 1.125rem;
+  padding: 1.25rem 2rem;
+}
+
+.dashboard.high-contrast-modern .back-button:hover {
+  background: #ff0000;
+}
+
+.dashboard.high-contrast-modern .form-group label {
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+
+.dashboard.high-contrast-modern .form-group input,
+.dashboard.high-contrast-modern .form-group select,
+.dashboard.high-contrast-modern .form-group textarea {
+  background: #ffffff;
+  border: 3px solid #000000;
+  border-radius: 0;
+  color: #000000;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 1rem 1.25rem;
+}
+
+.dashboard.high-contrast-modern .form-group input:focus,
+.dashboard.high-contrast-modern .form-group select:focus,
+.dashboard.high-contrast-modern .form-group textarea:focus {
+  background: #000000;
+  color: #ffffff;
+  outline: 4px solid #ff0000;
+}
+
+.dashboard.high-contrast-modern .btn-primary {
+  background: #000000;
+  color: #ffffff;
+  border: none;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 1.125rem;
+  padding: 1.25rem 2.5rem;
+}
+
+.dashboard.high-contrast-modern .btn-primary:hover {
+  background: #ff0000;
+}
+
+.dashboard.high-contrast-modern .btn-secondary {
+  background: #ffffff;
+  color: #000000;
+  border: 3px solid #000000;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 1.125rem;
+  padding: 1.25rem 2.5rem;
+}
+
+.dashboard.high-contrast-modern .btn-secondary:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.dashboard.high-contrast-modern h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.dashboard.high-contrast-modern h3 {
+  font-size: 1.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.dashboard.high-contrast-modern .data-table {
+  border: 3px solid #000000;
+}
+
+.dashboard.high-contrast-modern .data-table th,
+.dashboard.high-contrast-modern .data-table td {
+  border: 2px solid #000000;
+  font-weight: 700;
+  padding: 1.25rem;
+}
+
+.dashboard.high-contrast-modern .data-table th {
+  background: #000000;
+  color: #ffffff;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+

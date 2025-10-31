@@ -1,0 +1,173 @@
+/* Paper-Cut Illustration - 纸片剪贴风格 */
+.dashboard.paper-cut-illustration {
+  background: #a8dadc;
+  color: #1d3557;
+}
+
+.dashboard.paper-cut-illustration .sidebar {
+  background: #e63946;
+  box-shadow: 
+    8px 0 0 #1d3557,
+    16px 0 0 #f1faee;
+  border-right: none;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 0 5%);
+}
+
+.dashboard.paper-cut-illustration .sidebar-header {
+  border-bottom: 3px dashed #f1faee;
+  color: #f1faee;
+  font-weight: 700;
+}
+
+.dashboard.paper-cut-illustration .nav-item {
+  color: #f1faee;
+  border: none;
+  position: relative;
+  clip-path: polygon(5% 0, 100% 0, 95% 100%, 0 100%);
+  margin: 0.5rem 1rem;
+}
+
+.dashboard.paper-cut-illustration .nav-item:hover {
+  background: #457b9d;
+  box-shadow: 4px 4px 0 #1d3557;
+}
+
+.dashboard.paper-cut-illustration .nav-item.active {
+  background: #f1faee;
+  color: #e63946;
+  box-shadow: 6px 6px 0 #1d3557;
+}
+
+.dashboard.paper-cut-illustration .top-navbar {
+  background: #f1faee;
+  border-bottom: none;
+  box-shadow: 0 6px 0 #1d3557;
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+}
+
+.dashboard.paper-cut-illustration .menu-toggle,
+.dashboard.paper-cut-illustration .icon-btn {
+  color: #e63946;
+  border: 2px solid #e63946;
+  border-radius: 0;
+  clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
+}
+
+.dashboard.paper-cut-illustration .menu-toggle:hover,
+.dashboard.paper-cut-illustration .icon-btn:hover {
+  background: #e63946;
+  color: #f1faee;
+  box-shadow: 3px 3px 0 #1d3557;
+}
+
+.dashboard.paper-cut-illustration .navbar-search input {
+  background: #ffffff;
+  border: 3px solid #1d3557;
+  border-radius: 0;
+  color: #1d3557;
+  box-shadow: 4px 4px 0 #e63946;
+}
+
+.dashboard.paper-cut-illustration .user-avatar {
+  background: #457b9d;
+  color: #f1faee;
+  border: 3px solid #1d3557;
+  border-radius: 0;
+  box-shadow: 4px 4px 0 #e63946;
+  clip-path: circle(50%);
+}
+
+.dashboard.paper-cut-illustration .stat-card {
+  background: #f1faee;
+  box-shadow: 8px 8px 0 #1d3557;
+  border: 3px solid #1d3557;
+  border-radius: 0;
+  clip-path: polygon(0 0, 100% 0, 100% 95%, 5% 100%);
+}
+
+.dashboard.paper-cut-illustration .stat-card:nth-child(2) {
+  clip-path: polygon(0 0, 95% 0, 100% 100%, 0 100%);
+  box-shadow: 8px 8px 0 #e63946;
+}
+
+.dashboard.paper-cut-illustration .stat-card:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 12px 12px 0 #1d3557;
+}
+
+.dashboard.paper-cut-illustration .chart-card,
+.dashboard.paper-cut-illustration .table-section,
+.dashboard.paper-cut-illustration .form-section {
+  background: #f1faee;
+  box-shadow: 10px 10px 0 #1d3557;
+  border: 4px solid #1d3557;
+  border-radius: 0;
+}
+
+.dashboard.paper-cut-illustration .bar {
+  background: #e63946;
+  border: 2px solid #1d3557;
+  border-radius: 0;
+  box-shadow: 4px 4px 0 #1d3557;
+}
+
+.dashboard.paper-cut-illustration .bar:nth-child(even) {
+  background: #457b9d;
+}
+
+.dashboard.paper-cut-illustration .pie-segment {
+  background: #e63946;
+  border: 4px solid #1d3557;
+  border-radius: 0;
+  clip-path: circle(50%);
+  color: #f1faee;
+  font-weight: 700;
+  box-shadow: 8px 8px 0 #1d3557;
+}
+
+.dashboard.paper-cut-illustration .back-button {
+  background: #e63946;
+  color: #f1faee;
+  border: none;
+  border-radius: 0;
+  font-weight: 700;
+  box-shadow: 6px 6px 0 #1d3557;
+  clip-path: polygon(5% 0, 100% 0, 95% 100%, 0 100%);
+}
+
+.dashboard.paper-cut-illustration .back-button:hover {
+  background: #457b9d;
+  box-shadow: 8px 8px 0 #1d3557;
+}
+
+.dashboard.paper-cut-illustration .form-group input,
+.dashboard.paper-cut-illustration .form-group select,
+.dashboard.paper-cut-illustration .form-group textarea {
+  background: #ffffff;
+  border: 3px solid #1d3557;
+  border-radius: 0;
+  color: #1d3557;
+}
+
+.dashboard.paper-cut-illustration .btn-primary {
+  background: #e63946;
+  color: #f1faee;
+  border: none;
+  border-radius: 0;
+  font-weight: 700;
+  box-shadow: 5px 5px 0 #1d3557;
+  clip-path: polygon(5% 0, 100% 0, 95% 100%, 0 100%);
+}
+
+.dashboard.paper-cut-illustration .btn-primary:hover {
+  background: #457b9d;
+}
+
+.dashboard.paper-cut-illustration .btn-secondary {
+  background: #f1faee;
+  color: #1d3557;
+  border: 3px solid #1d3557;
+  border-radius: 0;
+  font-weight: 700;
+}
+

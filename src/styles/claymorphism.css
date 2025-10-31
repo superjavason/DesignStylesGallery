@@ -1,0 +1,236 @@
+/* Claymorphism - 玩具感、黏土质感、圆润 */
+.dashboard.claymorphism {
+  background: linear-gradient(135deg, #f7f7f7 0%, #e8e8e8 100%);
+  color: #2d3436;
+}
+
+.dashboard.claymorphism .sidebar {
+  background: 
+    linear-gradient(145deg, #ffffff, #f0f0f0);
+  box-shadow: 
+    20px 20px 60px #d9d9d9,
+    -20px -20px 60px #ffffff,
+    inset 5px 5px 10px rgba(209, 217, 230, 0.2);
+  border-radius: 30px;
+  margin: 1rem;
+  border: none;
+}
+
+.dashboard.claymorphism .sidebar-header {
+  border-bottom: none;
+  padding: 2rem 1.5rem;
+}
+
+.dashboard.claymorphism .sidebar-header h2 {
+  color: #ff6b6b;
+  font-weight: 600;
+}
+
+.dashboard.claymorphism .nav-item {
+  color: #2d3436;
+  border-radius: 20px;
+  margin: 0.5rem 1rem;
+  padding: 1rem 1.5rem;
+  border: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dashboard.claymorphism .nav-item:hover {
+  background: 
+    linear-gradient(145deg, #f5f5f5, #e0e0e0);
+  box-shadow: 
+    10px 10px 20px #d1d1d1,
+    -10px -10px 20px #ffffff;
+}
+
+.dashboard.claymorphism .nav-item.active {
+  background: 
+    linear-gradient(145deg, #ff6b6b, #ff5252);
+  box-shadow: 
+    15px 15px 30px #c75353,
+    -15px -15px 30px #ff8585;
+  color: #ffffff;
+}
+
+.dashboard.claymorphism .top-navbar {
+  background: 
+    linear-gradient(145deg, #ffffff, #f0f0f0);
+  box-shadow: 
+    10px 10px 30px #d9d9d9,
+    -10px -10px 30px #ffffff;
+  border: none;
+  border-radius: 0 0 30px 30px;
+  margin: 0 1rem;
+}
+
+.dashboard.claymorphism .menu-toggle,
+.dashboard.claymorphism .icon-btn {
+  color: #2d3436;
+  background: 
+    linear-gradient(145deg, #ffffff, #f0f0f0);
+  box-shadow: 
+    8px 8px 16px #d1d1d1,
+    -8px -8px 16px #ffffff;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+}
+
+.dashboard.claymorphism .menu-toggle:hover,
+.dashboard.claymorphism .icon-btn:hover {
+  box-shadow: 
+    4px 4px 8px #d1d1d1,
+    -4px -4px 8px #ffffff,
+    inset 2px 2px 5px rgba(209, 217, 230, 0.3);
+}
+
+.dashboard.claymorphism .navbar-search input {
+  background: 
+    linear-gradient(145deg, #f5f5f5, #e5e5e5);
+  border: none;
+  box-shadow: 
+    inset 8px 8px 16px #d1d1d1,
+    inset -8px -8px 16px #ffffff;
+  border-radius: 25px;
+  padding: 0.75rem 1.5rem;
+}
+
+.dashboard.claymorphism .user-avatar {
+  background: 
+    linear-gradient(145deg, #4ecdc4, #44b3aa);
+  box-shadow: 
+    10px 10px 20px #3a9a93,
+    -10px -10px 20px #5ce0d5;
+  border-radius: 50%;
+  font-weight: 600;
+}
+
+.dashboard.claymorphism .stat-card {
+  background: 
+    linear-gradient(145deg, #ffffff, #f0f0f0);
+  box-shadow: 
+    20px 20px 40px #d1d1d1,
+    -20px -20px 40px #ffffff,
+    inset 5px 5px 10px rgba(209, 217, 230, 0.1);
+  border-radius: 30px;
+  border: none;
+}
+
+.dashboard.claymorphism .stat-card:hover {
+  box-shadow: 
+    25px 25px 50px #c5c5c5,
+    -25px -25px 50px #ffffff,
+    inset 5px 5px 10px rgba(209, 217, 230, 0.2);
+}
+
+.dashboard.claymorphism .chart-card,
+.dashboard.claymorphism .table-section,
+.dashboard.claymorphism .form-section {
+  background: 
+    linear-gradient(145deg, #ffffff, #f0f0f0);
+  box-shadow: 
+    20px 20px 40px #d1d1d1,
+    -20px -20px 40px #ffffff,
+    inset 5px 5px 10px rgba(209, 217, 230, 0.1);
+  border-radius: 30px;
+  border: none;
+}
+
+.dashboard.claymorphism .bar {
+  background: 
+    linear-gradient(180deg, #ff6b6b, #ee5a6f);
+  box-shadow: 
+    10px 10px 20px rgba(238, 90, 111, 0.3),
+    -5px -5px 15px rgba(255, 107, 107, 0.5);
+  border-radius: 20px 20px 0 0;
+}
+
+.dashboard.claymorphism .bar:nth-child(even) {
+  background: 
+    linear-gradient(180deg, #4ecdc4, #44b3aa);
+  box-shadow: 
+    10px 10px 20px rgba(68, 179, 170, 0.3),
+    -5px -5px 15px rgba(78, 205, 196, 0.5);
+}
+
+.dashboard.claymorphism .pie-segment {
+  background: 
+    linear-gradient(145deg, #fee440, #f4d93e);
+  box-shadow: 
+    15px 15px 30px rgba(244, 217, 62, 0.4),
+    -15px -15px 30px rgba(254, 228, 64, 0.6);
+  border-radius: 50%;
+  color: #2d3436;
+  font-weight: 700;
+}
+
+.dashboard.claymorphism .back-button {
+  background: 
+    linear-gradient(145deg, #ffffff, #f0f0f0);
+  color: #2d3436;
+  border: none;
+  box-shadow: 
+    15px 15px 30px #d1d1d1,
+    -15px -15px 30px #ffffff;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.dashboard.claymorphism .back-button:hover {
+  box-shadow: 
+    8px 8px 16px #d1d1d1,
+    -8px -8px 16px #ffffff,
+    inset 4px 4px 8px rgba(209, 217, 230, 0.3);
+}
+
+.dashboard.claymorphism .form-group input,
+.dashboard.claymorphism .form-group select,
+.dashboard.claymorphism .form-group textarea {
+  background: 
+    linear-gradient(145deg, #f5f5f5, #e5e5e5);
+  border: none;
+  box-shadow: 
+    inset 10px 10px 20px #d1d1d1,
+    inset -10px -10px 20px #ffffff;
+  border-radius: 20px;
+  padding: 1rem 1.5rem;
+}
+
+.dashboard.claymorphism .btn-primary {
+  background: 
+    linear-gradient(145deg, #ff6b6b, #ff5252);
+  color: #ffffff;
+  border: none;
+  box-shadow: 
+    15px 15px 30px #c75353,
+    -15px -15px 30px #ff8585;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.dashboard.claymorphism .btn-primary:hover {
+  box-shadow: 
+    20px 20px 40px #c75353,
+    -20px -20px 40px #ff8585,
+    inset 5px 5px 10px rgba(199, 83, 83, 0.3);
+}
+
+.dashboard.claymorphism .btn-secondary {
+  background: 
+    linear-gradient(145deg, #ffffff, #f0f0f0);
+  color: #2d3436;
+  border: none;
+  box-shadow: 
+    15px 15px 30px #d1d1d1,
+    -15px -15px 30px #ffffff;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.dashboard.claymorphism .btn-secondary:hover {
+  box-shadow: 
+    8px 8px 16px #d1d1d1,
+    -8px -8px 16px #ffffff,
+    inset 4px 4px 8px rgba(209, 217, 230, 0.3);
+}
+

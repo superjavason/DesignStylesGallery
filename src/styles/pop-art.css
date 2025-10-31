@@ -1,0 +1,294 @@
+/* Pop Art - 大胆色彩、图案、60年代感 */
+.dashboard.pop-art {
+  background: 
+    repeating-linear-gradient(
+      45deg,
+      #8338ec 0px,
+      #8338ec 20px,
+      #ff006e 20px,
+      #ff006e 40px,
+      #ffbe0b 40px,
+      #ffbe0b 60px,
+      #3a86ff 60px,
+      #3a86ff 80px
+    );
+  color: #ffffff;
+  font-family: 'Impact', 'Arial Black', sans-serif;
+}
+
+.dashboard.pop-art .sidebar {
+  background: 
+    repeating-linear-gradient(
+      0deg,
+      #ff006e 0px,
+      #ff006e 10px,
+      #ffbe0b 10px,
+      #ffbe0b 20px
+    );
+  box-shadow: 
+    8px 0 0 #000000,
+    16px 0 0 #ffffff;
+  border-right: 4px solid #000000;
+}
+
+.dashboard.pop-art .sidebar-header {
+  border-bottom: 4px solid #000000;
+  background: #ffffff;
+  color: #ff006e;
+  text-transform: uppercase;
+  font-weight: 900;
+  text-shadow: 
+    3px 3px 0 #ffbe0b,
+    -1px -1px 0 #000000;
+}
+
+.dashboard.pop-art .nav-item {
+  color: #000000;
+  background: #ffffff;
+  border: 3px solid #000000;
+  margin: 0.5rem 1rem;
+  text-transform: uppercase;
+  font-weight: 900;
+  box-shadow: 4px 4px 0 #000000;
+}
+
+.dashboard.pop-art .nav-item:hover {
+  background: #ffbe0b;
+  box-shadow: 6px 6px 0 #000000;
+  transform: translate(-2px, -2px);
+}
+
+.dashboard.pop-art .nav-item.active {
+  background: #3a86ff;
+  color: #ffffff;
+  box-shadow: 8px 8px 0 #000000;
+}
+
+.dashboard.pop-art .top-navbar {
+  background: 
+    repeating-linear-gradient(
+      90deg,
+      #ffbe0b 0px,
+      #ffbe0b 20px,
+      #3a86ff 20px,
+      #3a86ff 40px
+    );
+  border-bottom: 4px solid #000000;
+  box-shadow: 
+    0 4px 0 #ffffff,
+    0 8px 0 #000000;
+}
+
+.dashboard.pop-art .menu-toggle,
+.dashboard.pop-art .icon-btn {
+  background: #ffffff;
+  color: #ff006e;
+  border: 3px solid #000000;
+  border-radius: 50%;
+  font-weight: 900;
+  box-shadow: 3px 3px 0 #000000;
+}
+
+.dashboard.pop-art .menu-toggle:hover,
+.dashboard.pop-art .icon-btn:hover {
+  background: #ff006e;
+  color: #ffffff;
+  box-shadow: 5px 5px 0 #000000;
+  transform: rotate(15deg);
+}
+
+.dashboard.pop-art .navbar-search input {
+  background: #ffffff;
+  border: 3px solid #000000;
+  border-radius: 0;
+  color: #000000;
+  font-weight: 700;
+  box-shadow: 4px 4px 0 #ff006e;
+}
+
+.dashboard.pop-art .user-avatar {
+  background: 
+    radial-gradient(circle, #3a86ff, #8338ec);
+  color: #ffffff;
+  border: 4px solid #000000;
+  box-shadow: 
+    0 0 0 4px #ffbe0b,
+    0 0 0 8px #000000,
+    6px 6px 0 8px #000000;
+  border-radius: 50%;
+  font-weight: 900;
+}
+
+.dashboard.pop-art .stat-card {
+  background: #ffffff;
+  box-shadow: 
+    10px 10px 0 #000000;
+  border: 5px solid #000000;
+  border-radius: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard.pop-art .stat-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 100%;
+  height: 100%;
+  background: 
+    repeating-linear-gradient(
+      45deg,
+      transparent 0px,
+      transparent 5px,
+      rgba(255, 0, 110, 0.1) 5px,
+      rgba(255, 0, 110, 0.1) 10px
+    );
+}
+
+.dashboard.pop-art .stat-card:nth-child(1) {
+  border-top: 10px solid #ff006e;
+}
+
+.dashboard.pop-art .stat-card:nth-child(2) {
+  border-top: 10px solid #ffbe0b;
+}
+
+.dashboard.pop-art .stat-card:nth-child(3) {
+  border-top: 10px solid #3a86ff;
+}
+
+.dashboard.pop-art .stat-card:nth-child(4) {
+  border-top: 10px solid #8338ec;
+}
+
+.dashboard.pop-art .stat-card:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 
+    14px 14px 0 #000000;
+}
+
+.dashboard.pop-art .chart-card,
+.dashboard.pop-art .table-section,
+.dashboard.pop-art .form-section {
+  background: #ffffff;
+  box-shadow: 
+    12px 12px 0 #000000;
+  border: 5px solid #000000;
+  border-radius: 0;
+}
+
+.dashboard.pop-art .bar {
+  background: 
+    repeating-linear-gradient(
+      0deg,
+      #ff006e 0px,
+      #ff006e 4px,
+      #ffbe0b 4px,
+      #ffbe0b 8px
+    );
+  border: 3px solid #000000;
+  border-radius: 0;
+  box-shadow: 4px 4px 0 #000000;
+}
+
+.dashboard.pop-art .bar:nth-child(even) {
+  background: 
+    repeating-linear-gradient(
+      0deg,
+      #3a86ff 0px,
+      #3a86ff 4px,
+      #8338ec 4px,
+      #8338ec 8px
+    );
+}
+
+.dashboard.pop-art .pie-segment {
+  background: 
+    conic-gradient(from 0deg, 
+      #ff006e 0deg 90deg,
+      #ffbe0b 90deg 180deg,
+      #3a86ff 180deg 270deg,
+      #8338ec 270deg 360deg
+    );
+  border: 6px solid #000000;
+  border-radius: 50%;
+  box-shadow: 
+    0 0 0 4px #ffffff,
+    0 0 0 8px #000000,
+    10px 10px 0 8px #000000;
+  color: #ffffff;
+  font-weight: 900;
+  text-shadow: 
+    2px 2px 0 #000000,
+    -1px -1px 0 #000000;
+}
+
+.dashboard.pop-art .back-button {
+  background: #ffbe0b;
+  color: #000000;
+  border: none;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 1.125rem;
+  box-shadow: 
+    6px 6px 0 #000000;
+  border: 4px solid #000000;
+}
+
+.dashboard.pop-art .back-button:hover {
+  background: #ff006e;
+  color: #ffffff;
+  box-shadow: 
+    10px 10px 0 #000000;
+  transform: translate(-4px, -8px);
+}
+
+.dashboard.pop-art .form-group input,
+.dashboard.pop-art .form-group select,
+.dashboard.pop-art .form-group textarea {
+  background: #ffffff;
+  border: 3px solid #000000;
+  border-radius: 0;
+  color: #000000;
+  font-weight: 700;
+}
+
+.dashboard.pop-art .btn-primary {
+  background: #ff006e;
+  color: #ffffff;
+  border: 4px solid #000000;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 900;
+  box-shadow: 
+    6px 6px 0 #000000;
+}
+
+.dashboard.pop-art .btn-primary:hover {
+  background: #3a86ff;
+  box-shadow: 
+    8px 8px 0 #000000;
+  transform: translate(-2px, -2px);
+}
+
+.dashboard.pop-art .btn-secondary {
+  background: #ffffff;
+  color: #000000;
+  border: 4px solid #000000;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 900;
+}
+
+.dashboard.pop-art h1,
+.dashboard.pop-art h3 {
+  text-transform: uppercase;
+  font-weight: 900;
+  color: #ff006e;
+  text-shadow: 
+    4px 4px 0 #ffbe0b,
+    -2px -2px 0 #000000;
+}
+

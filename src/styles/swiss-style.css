@@ -1,0 +1,231 @@
+/* Swiss Style - 瑞士风格／国际主义排版 */
+.dashboard.swiss-style {
+  background: #edf2f4;
+  color: #2b2d42;
+  font-family: 'Helvetica Neue', 'Arial', sans-serif;
+}
+
+.dashboard.swiss-style .sidebar {
+  background: #ffffff;
+  box-shadow: none;
+  border-right: 1px solid #8d99ae;
+}
+
+.dashboard.swiss-style .sidebar-header {
+  border-bottom: 1px solid #8d99ae;
+  color: #d90429;
+  font-weight: 500;
+  text-transform: lowercase;
+  letter-spacing: -0.02em;
+  padding: 3rem 2rem 2rem;
+}
+
+.dashboard.swiss-style .nav-item {
+  color: #2b2d42;
+  border: none;
+  font-weight: 400;
+  font-size: 0.875rem;
+  padding: 1rem 2rem;
+}
+
+.dashboard.swiss-style .nav-item:hover {
+  background: #edf2f4;
+}
+
+.dashboard.swiss-style .nav-item.active {
+  background: #d90429;
+  color: #ffffff;
+}
+
+.dashboard.swiss-style .top-navbar {
+  background: #ffffff;
+  border-bottom: 1px solid #8d99ae;
+  box-shadow: none;
+}
+
+.dashboard.swiss-style .menu-toggle,
+.dashboard.swiss-style .icon-btn {
+  color: #2b2d42;
+  border: 1px solid #8d99ae;
+  border-radius: 0;
+}
+
+.dashboard.swiss-style .menu-toggle:hover,
+.dashboard.swiss-style .icon-btn:hover {
+  background: #edf2f4;
+}
+
+.dashboard.swiss-style .navbar-search input {
+  background: #edf2f4;
+  border: none;
+  border-bottom: 1px solid #8d99ae;
+  border-radius: 0;
+  color: #2b2d42;
+  padding: 0.5rem 0;
+}
+
+.dashboard.swiss-style .navbar-search input::placeholder {
+  color: #8d99ae;
+}
+
+.dashboard.swiss-style .user-avatar {
+  background: #d90429;
+  color: #ffffff;
+  border-radius: 50%;
+  border: 1px solid #8d99ae;
+}
+
+.dashboard.swiss-style .page-content {
+  padding: 3rem 4rem;
+}
+
+.dashboard.swiss-style .stat-card {
+  background: #ffffff;
+  box-shadow: none;
+  border: 1px solid #8d99ae;
+  border-radius: 0;
+  padding: 3rem 2rem;
+}
+
+.dashboard.swiss-style .stat-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 500;
+}
+
+.dashboard.swiss-style .stat-value {
+  font-size: 3rem;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.dashboard.swiss-style .stat-card:hover {
+  border-color: #d90429;
+}
+
+.dashboard.swiss-style .chart-card,
+.dashboard.swiss-style .table-section,
+.dashboard.swiss-style .form-section {
+  background: #ffffff;
+  box-shadow: none;
+  border: 1px solid #8d99ae;
+  border-radius: 0;
+  padding: 3rem 2rem;
+}
+
+.dashboard.swiss-style .bar {
+  background: #d90429;
+  border-radius: 0;
+}
+
+.dashboard.swiss-style .bar:nth-child(2n) {
+  background: #ef233c;
+}
+
+.dashboard.swiss-style .pie-segment {
+  background: #d90429;
+  border: 1px solid #8d99ae;
+  border-radius: 50%;
+  color: #ffffff;
+  font-weight: 300;
+}
+
+.dashboard.swiss-style .back-button {
+  background: transparent;
+  color: #d90429;
+  border: 1px solid #d90429;
+  border-radius: 0;
+  font-weight: 500;
+  padding: 1rem 2rem;
+}
+
+.dashboard.swiss-style .back-button:hover {
+  background: #d90429;
+  color: #ffffff;
+}
+
+.dashboard.swiss-style .form-group label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.dashboard.swiss-style .form-group input,
+.dashboard.swiss-style .form-group select,
+.dashboard.swiss-style .form-group textarea {
+  background: #ffffff;
+  border: none;
+  border-bottom: 1px solid #8d99ae;
+  border-radius: 0;
+  color: #2b2d42;
+  padding: 0.75rem 0;
+  font-weight: 400;
+}
+
+.dashboard.swiss-style .form-group input:focus,
+.dashboard.swiss-style .form-group select:focus,
+.dashboard.swiss-style .form-group textarea:focus {
+  border-bottom-color: #d90429;
+}
+
+.dashboard.swiss-style .btn-primary {
+  background: #d90429;
+  color: #ffffff;
+  border: none;
+  border-radius: 0;
+  font-weight: 500;
+  padding: 1rem 3rem;
+}
+
+.dashboard.swiss-style .btn-primary:hover {
+  background: #ef233c;
+}
+
+.dashboard.swiss-style .btn-secondary {
+  background: transparent;
+  color: #2b2d42;
+  border: 1px solid #8d99ae;
+  border-radius: 0;
+  font-weight: 500;
+  padding: 1rem 3rem;
+}
+
+.dashboard.swiss-style .btn-secondary:hover {
+  background: #edf2f4;
+}
+
+.dashboard.swiss-style h1 {
+  font-size: 4rem;
+  font-weight: 300;
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.dashboard.swiss-style h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.dashboard.swiss-style .data-table th {
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+}
+
+.dashboard.swiss-style .data-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.dashboard.swiss-style .data-table th,
+.dashboard.swiss-style .data-table td {
+  border-bottom: 1px solid #edf2f4;
+  padding: 1.25rem 1rem;
+  text-align: left;
+}
+

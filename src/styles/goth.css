@@ -1,0 +1,266 @@
+/* Goth / Tenebrism - 黑暗＋强烈光影对比 */
+.dashboard.goth---tenebrism {
+  background: 
+    radial-gradient(ellipse at 50% 20%, rgba(106, 4, 15, 0.3) 0%, transparent 50%),
+    radial-gradient(ellipse at 20% 80%, rgba(157, 2, 8, 0.2) 0%, transparent 50%),
+    #03071e;
+  color: #e5e5e5;
+  font-family: 'Garamond', 'Georgia', serif;
+}
+
+.dashboard.goth---tenebrism .sidebar {
+  background: 
+    linear-gradient(180deg, rgba(106, 4, 15, 0.6), rgba(3, 7, 30, 0.95));
+  border-right: 2px solid #6a040f;
+  box-shadow: 
+    0 0 30px rgba(106, 4, 15, 0.5),
+    inset -4px 0 20px rgba(220, 47, 2, 0.1);
+}
+
+.dashboard.goth---tenebrism .sidebar-header {
+  border-bottom: 2px solid rgba(157, 2, 8, 0.6);
+  border-top: 1px solid rgba(157, 2, 8, 0.3);
+  color: #dc2f02;
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  text-shadow: 0 0 20px rgba(220, 47, 2, 0.8);
+}
+
+.dashboard.goth---tenebrism .nav-item {
+  color: #e5e5e5;
+  border: none;
+  border-left: 2px solid transparent;
+  font-weight: 300;
+  position: relative;
+}
+
+.dashboard.goth---tenebrism .nav-item::before {
+  content: '†';
+  position: absolute;
+  left: 1rem;
+  color: #6a040f;
+  font-size: 1.2rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.dashboard.goth---tenebrism .nav-item:hover {
+  background: rgba(106, 4, 15, 0.3);
+  border-left-color: rgba(157, 2, 8, 0.5);
+  box-shadow: inset 4px 0 15px rgba(220, 47, 2, 0.2);
+}
+
+.dashboard.goth---tenebrism .nav-item:hover::before {
+  opacity: 1;
+}
+
+.dashboard.goth---tenebrism .nav-item.active {
+  background: rgba(106, 4, 15, 0.5);
+  border-left-color: #dc2f02;
+  color: #dc2f02;
+  box-shadow: 
+    inset 4px 0 20px rgba(220, 47, 2, 0.4),
+    0 0 20px rgba(220, 47, 2, 0.2);
+}
+
+.dashboard.goth---tenebrism .nav-item.active::before {
+  opacity: 1;
+  color: #dc2f02;
+  text-shadow: 0 0 10px rgba(220, 47, 2, 0.8);
+}
+
+.dashboard.goth---tenebrism .top-navbar {
+  background: rgba(3, 7, 30, 0.98);
+  border-bottom: 2px solid #6a040f;
+  box-shadow: 
+    0 4px 20px rgba(0, 0, 0, 0.8),
+    0 0 30px rgba(106, 4, 15, 0.3);
+}
+
+.dashboard.goth---tenebrism .menu-toggle,
+.dashboard.goth---tenebrism .icon-btn {
+  color: #dc2f02;
+  border: 1px solid rgba(157, 2, 8, 0.5);
+  background: rgba(106, 4, 15, 0.3);
+  text-shadow: 0 0 10px rgba(220, 47, 2, 0.6);
+}
+
+.dashboard.goth---tenebrism .menu-toggle:hover,
+.dashboard.goth---tenebrism .icon-btn:hover {
+  background: rgba(157, 2, 8, 0.5);
+  box-shadow: 
+    0 0 20px rgba(220, 47, 2, 0.5),
+    inset 0 0 15px rgba(106, 4, 15, 0.6);
+}
+
+.dashboard.goth---tenebrism .navbar-search input {
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(157, 2, 8, 0.5);
+  color: #e5e5e5;
+  box-shadow: 
+    inset 0 0 20px rgba(106, 4, 15, 0.4),
+    0 0 10px rgba(220, 47, 2, 0.2);
+}
+
+.dashboard.goth---tenebrism .navbar-search input::placeholder {
+  color: rgba(229, 229, 229, 0.4);
+}
+
+.dashboard.goth---tenebrism .user-avatar {
+  background: 
+    radial-gradient(circle, #6a040f, #9d0208);
+  color: #e5e5e5;
+  border: 2px solid #dc2f02;
+  box-shadow: 
+    0 0 25px rgba(220, 47, 2, 0.6),
+    inset 0 0 15px rgba(0, 0, 0, 0.8);
+  font-weight: 300;
+}
+
+.dashboard.goth---tenebrism .stat-card {
+  background: 
+    linear-gradient(135deg, rgba(3, 7, 30, 0.95), rgba(106, 4, 15, 0.3));
+  border: 1px solid rgba(157, 2, 8, 0.5);
+  box-shadow: 
+    0 8px 30px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(220, 47, 2, 0.2),
+    0 0 20px rgba(106, 4, 15, 0.3);
+  position: relative;
+}
+
+.dashboard.goth---tenebrism .stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #dc2f02, transparent);
+}
+
+.dashboard.goth---tenebrism .stat-card:hover {
+  border-color: #dc2f02;
+  box-shadow: 
+    0 12px 40px rgba(0, 0, 0, 0.9),
+    0 0 30px rgba(220, 47, 2, 0.5),
+    inset 0 0 30px rgba(106, 4, 15, 0.4);
+}
+
+.dashboard.goth---tenebrism .chart-card,
+.dashboard.goth---tenebrism .table-section,
+.dashboard.goth---tenebrism .form-section {
+  background: 
+    linear-gradient(135deg, rgba(3, 7, 30, 0.95), rgba(106, 4, 15, 0.3));
+  border: 1px solid rgba(157, 2, 8, 0.5);
+  box-shadow: 
+    0 8px 30px rgba(0, 0, 0, 0.8),
+    0 0 20px rgba(106, 4, 15, 0.3);
+}
+
+.dashboard.goth---tenebrism .bar {
+  background: 
+    linear-gradient(180deg, #6a040f, #9d0208);
+  box-shadow: 
+    0 0 20px rgba(220, 47, 2, 0.5),
+    inset 0 1px 0 rgba(220, 47, 2, 0.4),
+    inset 0 -4px 8px rgba(0, 0, 0, 0.8);
+  border-bottom: 1px solid rgba(220, 47, 2, 0.6);
+}
+
+.dashboard.goth---tenebrism .pie-segment {
+  background: 
+    radial-gradient(circle, #6a040f, #9d0208, #03071e);
+  border: 2px solid #dc2f02;
+  box-shadow: 
+    0 0 40px rgba(220, 47, 2, 0.6),
+    inset 0 0 30px rgba(0, 0, 0, 0.8);
+  color: #e5e5e5;
+  font-weight: 300;
+  text-shadow: 0 0 15px rgba(220, 47, 2, 0.8);
+}
+
+.dashboard.goth---tenebrism .back-button {
+  background: rgba(3, 7, 30, 0.9);
+  color: #dc2f02;
+  border: 2px solid #6a040f;
+  box-shadow: 
+    0 4px 15px rgba(0, 0, 0, 0.8),
+    0 0 15px rgba(106, 4, 15, 0.4);
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 10px rgba(220, 47, 2, 0.6);
+}
+
+.dashboard.goth---tenebrism .back-button:hover {
+  background: rgba(106, 4, 15, 0.5);
+  box-shadow: 
+    0 6px 20px rgba(0, 0, 0, 0.9),
+    0 0 25px rgba(220, 47, 2, 0.6);
+}
+
+.dashboard.goth---tenebrism .form-group input,
+.dashboard.goth---tenebrism .form-group select,
+.dashboard.goth---tenebrism .form-group textarea {
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(157, 2, 8, 0.5);
+  color: #e5e5e5;
+  box-shadow: 
+    inset 0 0 15px rgba(106, 4, 15, 0.4);
+}
+
+.dashboard.goth---tenebrism .form-group input:focus,
+.dashboard.goth---tenebrism .form-group select:focus,
+.dashboard.goth---tenebrism .form-group textarea:focus {
+  border-color: #dc2f02;
+  box-shadow: 
+    inset 0 0 20px rgba(106, 4, 15, 0.6),
+    0 0 20px rgba(220, 47, 2, 0.4);
+}
+
+.dashboard.goth---tenebrism .btn-primary {
+  background: 
+    linear-gradient(135deg, #6a040f, #9d0208);
+  color: #e5e5e5;
+  border: 1px solid #dc2f02;
+  box-shadow: 
+    0 4px 15px rgba(220, 47, 2, 0.4),
+    inset 0 1px 0 rgba(220, 47, 2, 0.3);
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 10px rgba(220, 47, 2, 0.6);
+}
+
+.dashboard.goth---tenebrism .btn-primary:hover {
+  box-shadow: 
+    0 6px 20px rgba(220, 47, 2, 0.6),
+    0 0 30px rgba(220, 47, 2, 0.5);
+}
+
+.dashboard.goth---tenebrism .btn-secondary {
+  background: rgba(3, 7, 30, 0.9);
+  color: #dc2f02;
+  border: 2px solid #6a040f;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 10px rgba(220, 47, 2, 0.6);
+}
+
+.dashboard.goth---tenebrism h1,
+.dashboard.goth---tenebrism h3 {
+  color: #dc2f02;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 20px rgba(220, 47, 2, 0.8);
+}
+
+.dashboard.goth---tenebrism .data-table th,
+.dashboard.goth---tenebrism .data-table td {
+  border-bottom: 1px solid rgba(157, 2, 8, 0.3);
+}
+
+.dashboard.goth---tenebrism .data-table th {
+  color: #dc2f02;
+  text-shadow: 0 0 10px rgba(220, 47, 2, 0.5);
+}
+

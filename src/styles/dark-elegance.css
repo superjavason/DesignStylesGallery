@@ -1,0 +1,180 @@
+/* Dark Elegance - 黑暗＋金属／铜色 */
+.dashboard.dark-elegance {
+  background: 
+    radial-gradient(ellipse at top, #1a1a1a, #0d0d0d);
+  color: #e8e8e8;
+  font-family: 'Times New Roman', serif;
+}
+
+.dashboard.dark-elegance .sidebar {
+  background: 
+    linear-gradient(180deg, rgba(201, 160, 99, 0.1), rgba(26, 26, 26, 0.95));
+  border-right: 1px solid rgba(201, 160, 99, 0.3);
+  box-shadow: 
+    0 0 30px rgba(201, 160, 99, 0.15),
+    inset -2px 0 10px rgba(201, 160, 99, 0.1);
+}
+
+.dashboard.dark-elegance .sidebar-header {
+  border-bottom: 1px solid rgba(201, 160, 99, 0.4);
+  color: #c9a063;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.dashboard.dark-elegance .nav-item {
+  color: #e8e8e8;
+  border-left: 2px solid transparent;
+  font-weight: 300;
+}
+
+.dashboard.dark-elegance .nav-item:hover {
+  background: rgba(201, 160, 99, 0.1);
+  border-left-color: rgba(201, 160, 99, 0.5);
+}
+
+.dashboard.dark-elegance .nav-item.active {
+  background: rgba(201, 160, 99, 0.15);
+  border-left-color: #c9a063;
+  color: #c9a063;
+  box-shadow: inset 4px 0 12px rgba(201, 160, 99, 0.2);
+}
+
+.dashboard.dark-elegance .top-navbar {
+  background: rgba(13, 13, 13, 0.95);
+  border-bottom: 1px solid rgba(201, 160, 99, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.dashboard.dark-elegance .menu-toggle,
+.dashboard.dark-elegance .icon-btn {
+  color: #c9a063;
+  border: 1px solid rgba(201, 160, 99, 0.3);
+}
+
+.dashboard.dark-elegance .menu-toggle:hover,
+.dashboard.dark-elegance .icon-btn:hover {
+  background: rgba(201, 160, 99, 0.15);
+  box-shadow: 0 0 10px rgba(201, 160, 99, 0.3);
+}
+
+.dashboard.dark-elegance .navbar-search input {
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(201, 160, 99, 0.3);
+  color: #e8e8e8;
+}
+
+.dashboard.dark-elegance .navbar-search input::placeholder {
+  color: rgba(232, 232, 232, 0.5);
+}
+
+.dashboard.dark-elegance .user-avatar {
+  background: 
+    radial-gradient(circle, #c9a063, #8b7355);
+  color: #0d0d0d;
+  border: 2px solid #c9a063;
+  box-shadow: 0 0 20px rgba(201, 160, 99, 0.4);
+  font-weight: 600;
+}
+
+.dashboard.dark-elegance .stat-card {
+  background: 
+    linear-gradient(135deg, rgba(26, 26, 26, 0.8), rgba(13, 13, 13, 0.9));
+  border: 1px solid rgba(201, 160, 99, 0.3);
+  box-shadow: 
+    0 8px 24px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(201, 160, 99, 0.1);
+}
+
+.dashboard.dark-elegance .stat-card:hover {
+  border-color: rgba(201, 160, 99, 0.5);
+  box-shadow: 
+    0 12px 32px rgba(0, 0, 0, 0.6),
+    0 0 20px rgba(201, 160, 99, 0.2);
+}
+
+.dashboard.dark-elegance .chart-card,
+.dashboard.dark-elegance .table-section,
+.dashboard.dark-elegance .form-section {
+  background: 
+    linear-gradient(135deg, rgba(26, 26, 26, 0.8), rgba(13, 13, 13, 0.9));
+  border: 1px solid rgba(201, 160, 99, 0.3);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.dashboard.dark-elegance .bar {
+  background: 
+    linear-gradient(180deg, #c9a063, #8b7355);
+  box-shadow: 
+    0 4px 12px rgba(201, 160, 99, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.dashboard.dark-elegance .pie-segment {
+  background: 
+    radial-gradient(circle, #c9a063, #8b7355);
+  border: 2px solid rgba(201, 160, 99, 0.6);
+  box-shadow: 0 0 30px rgba(201, 160, 99, 0.4);
+  color: #0d0d0d;
+  font-weight: 700;
+}
+
+.dashboard.dark-elegance .back-button {
+  background: rgba(13, 13, 13, 0.8);
+  color: #c9a063;
+  border: 2px solid #c9a063;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  font-weight: 300;
+  letter-spacing: 0.1em;
+}
+
+.dashboard.dark-elegance .back-button:hover {
+  background: rgba(201, 160, 99, 0.2);
+  box-shadow: 0 6px 16px rgba(201, 160, 99, 0.3);
+}
+
+.dashboard.dark-elegance .form-group input,
+.dashboard.dark-elegance .form-group select,
+.dashboard.dark-elegance .form-group textarea {
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(201, 160, 99, 0.3);
+  color: #e8e8e8;
+}
+
+.dashboard.dark-elegance .form-group input:focus,
+.dashboard.dark-elegance .form-group select:focus,
+.dashboard.dark-elegance .form-group textarea:focus {
+  border-color: #c9a063;
+  box-shadow: 0 0 15px rgba(201, 160, 99, 0.3);
+}
+
+.dashboard.dark-elegance .btn-primary {
+  background: 
+    linear-gradient(135deg, #c9a063, #8b7355);
+  color: #0d0d0d;
+  border: none;
+  box-shadow: 0 4px 12px rgba(201, 160, 99, 0.4);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.dashboard.dark-elegance .btn-primary:hover {
+  box-shadow: 0 6px 16px rgba(201, 160, 99, 0.6);
+}
+
+.dashboard.dark-elegance .btn-secondary {
+  background: rgba(13, 13, 13, 0.8);
+  color: #c9a063;
+  border: 2px solid #c9a063;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+}
+
+.dashboard.dark-elegance h1,
+.dashboard.dark-elegance h3 {
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  color: #c9a063;
+}
+

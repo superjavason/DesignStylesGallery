@@ -1,0 +1,183 @@
+/* Brutalism - 原始、大胆、冲击强烈 */
+.dashboard.brutalism {
+  background: #ffffff;
+  color: #000000;
+  font-family: 'Courier New', monospace;
+}
+
+.dashboard.brutalism .sidebar {
+  background: #000000;
+  box-shadow: none;
+  border-right: 8px solid #ff0000;
+}
+
+.dashboard.brutalism .sidebar-header {
+  border-bottom: 4px solid #ffff00;
+  color: #ffff00;
+  text-transform: uppercase;
+  font-weight: 900;
+}
+
+.dashboard.brutalism .nav-item {
+  color: #ffffff;
+  border: none;
+  text-transform: uppercase;
+  font-weight: 700;
+  border-left: 4px solid transparent;
+}
+
+.dashboard.brutalism .nav-item:hover {
+  background: #ffff00;
+  color: #000000;
+}
+
+.dashboard.brutalism .nav-item.active {
+  background: #ff0000;
+  color: #ffffff;
+  border-left-color: #0000ff;
+}
+
+.dashboard.brutalism .top-navbar {
+  background: #ffff00;
+  border-bottom: 8px solid #000000;
+  box-shadow: none;
+  color: #000000;
+}
+
+.dashboard.brutalism .menu-toggle,
+.dashboard.brutalism .icon-btn {
+  color: #000000;
+  border: 3px solid #000000;
+  border-radius: 0;
+  font-weight: 900;
+}
+
+.dashboard.brutalism .menu-toggle:hover,
+.dashboard.brutalism .icon-btn:hover {
+  background: #ff0000;
+  color: #ffffff;
+}
+
+.dashboard.brutalism .navbar-search input {
+  background: #ffffff;
+  border: 4px solid #000000;
+  border-radius: 0;
+  color: #000000;
+  font-weight: 700;
+}
+
+.dashboard.brutalism .user-avatar {
+  background: #0000ff;
+  color: #ffffff;
+  border: 4px solid #000000;
+  border-radius: 0;
+  font-weight: 900;
+}
+
+.dashboard.brutalism .stat-card {
+  background: #ffffff;
+  box-shadow: 8px 8px 0 #000000;
+  border: 4px solid #000000;
+  border-radius: 0;
+  transform: rotate(-1deg);
+}
+
+.dashboard.brutalism .stat-card:nth-child(even) {
+  transform: rotate(1deg);
+}
+
+.dashboard.brutalism .stat-card:hover {
+  transform: rotate(0deg) translateY(-8px);
+  background: #ffff00;
+}
+
+.dashboard.brutalism .chart-card,
+.dashboard.brutalism .table-section,
+.dashboard.brutalism .form-section {
+  background: #ffffff;
+  box-shadow: 12px 12px 0 #000000;
+  border: 5px solid #000000;
+  border-radius: 0;
+}
+
+.dashboard.brutalism .bar {
+  background: #ff0000;
+  border: 3px solid #000000;
+  border-radius: 0;
+}
+
+.dashboard.brutalism .bar:nth-child(2n) {
+  background: #0000ff;
+}
+
+.dashboard.brutalism .bar:nth-child(3n) {
+  background: #ffff00;
+}
+
+.dashboard.brutalism .pie-segment {
+  background: #ff0000;
+  border: 5px solid #000000;
+  border-radius: 0;
+  color: #ffffff;
+  font-weight: 900;
+}
+
+.dashboard.brutalism .back-button {
+  background: #000000;
+  color: #ffffff;
+  border: none;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 900;
+  box-shadow: 6px 6px 0 #ff0000;
+}
+
+.dashboard.brutalism .back-button:hover {
+  background: #ff0000;
+  box-shadow: 6px 6px 0 #0000ff;
+}
+
+.dashboard.brutalism .form-group input,
+.dashboard.brutalism .form-group select,
+.dashboard.brutalism .form-group textarea {
+  background: #ffffff;
+  border: 3px solid #000000;
+  border-radius: 0;
+  color: #000000;
+  font-weight: 600;
+}
+
+.dashboard.brutalism .form-group input:focus,
+.dashboard.brutalism .form-group select:focus,
+.dashboard.brutalism .form-group textarea:focus {
+  border-color: #ff0000;
+  background: #ffff00;
+}
+
+.dashboard.brutalism .btn-primary {
+  background: #000000;
+  color: #ffffff;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 900;
+  box-shadow: 4px 4px 0 #ff0000;
+}
+
+.dashboard.brutalism .btn-primary:hover {
+  background: #0000ff;
+  box-shadow: 4px 4px 0 #ffff00;
+}
+
+.dashboard.brutalism .btn-secondary {
+  background: #ffffff;
+  color: #000000;
+  border: 3px solid #000000;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-weight: 900;
+}
+
+.dashboard.brutalism .btn-secondary:hover {
+  background: #ffff00;
+}
+

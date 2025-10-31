@@ -1,0 +1,143 @@
+/* Neumorphism - 柔和、浮雕化的界面 */
+.dashboard.neumorphism {
+  background: #e0e5ec;
+  color: #4a5568;
+}
+
+.dashboard.neumorphism .sidebar {
+  background: #e0e5ec;
+  box-shadow: 
+    9px 9px 16px rgba(163, 177, 198, 0.6),
+    -9px -9px 16px rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.neumorphism .sidebar-header {
+  border-bottom: none;
+}
+
+.dashboard.neumorphism .nav-item {
+  color: #4a5568;
+  border-left: none;
+}
+
+.dashboard.neumorphism .nav-item:hover,
+.dashboard.neumorphism .nav-item.active {
+  background: #e0e5ec;
+  box-shadow: 
+    inset 6px 6px 10px rgba(163, 177, 198, 0.5),
+    inset -6px -6px 10px rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.neumorphism .top-navbar {
+  background: #e0e5ec;
+  border-bottom: none;
+  box-shadow: 
+    6px 6px 12px rgba(163, 177, 198, 0.4),
+    -6px -6px 12px rgba(255, 255, 255, 0.4);
+}
+
+.dashboard.neumorphism .menu-toggle,
+.dashboard.neumorphism .icon-btn {
+  color: #4a5568;
+  background: #e0e5ec;
+  box-shadow: 
+    4px 4px 8px rgba(163, 177, 198, 0.4),
+    -4px -4px 8px rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.neumorphism .menu-toggle:hover,
+.dashboard.neumorphism .icon-btn:hover {
+  box-shadow: 
+    inset 4px 4px 8px rgba(163, 177, 198, 0.4),
+    inset -4px -4px 8px rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.neumorphism .navbar-search input {
+  background: #e0e5ec;
+  border: none;
+  color: #4a5568;
+  box-shadow: 
+    inset 4px 4px 8px rgba(163, 177, 198, 0.4),
+    inset -4px -4px 8px rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.neumorphism .user-avatar {
+  background: #a0aec0;
+  color: white;
+  box-shadow: 
+    4px 4px 8px rgba(163, 177, 198, 0.4),
+    -4px -4px 8px rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.neumorphism .stat-card {
+  background: #e0e5ec;
+  box-shadow: 
+    8px 8px 16px rgba(163, 177, 198, 0.5),
+    -8px -8px 16px rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.neumorphism .chart-card,
+.dashboard.neumorphism .table-section,
+.dashboard.neumorphism .form-section {
+  background: #e0e5ec;
+  box-shadow: 
+    8px 8px 16px rgba(163, 177, 198, 0.5),
+    -8px -8px 16px rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.neumorphism .bar {
+  background: linear-gradient(180deg, #a0aec0, #718096);
+  box-shadow: 
+    4px 4px 8px rgba(163, 177, 198, 0.4),
+    -4px -4px 8px rgba(255, 255, 255, 0.3);
+}
+
+.dashboard.neumorphism .pie-segment {
+  background: linear-gradient(135deg, #a0aec0, #718096);
+  box-shadow: 
+    8px 8px 16px rgba(163, 177, 198, 0.5),
+    -8px -8px 16px rgba(255, 255, 255, 0.5);
+  color: white;
+}
+
+.dashboard.neumorphism .back-button {
+  background: #e0e5ec;
+  color: #4a5568;
+  border: none;
+  box-shadow: 
+    6px 6px 12px rgba(163, 177, 198, 0.5),
+    -6px -6px 12px rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.neumorphism .back-button:hover {
+  box-shadow: 
+    inset 6px 6px 12px rgba(163, 177, 198, 0.5),
+    inset -6px -6px 12px rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.neumorphism .form-group input,
+.dashboard.neumorphism .form-group select,
+.dashboard.neumorphism .form-group textarea {
+  background: #e0e5ec;
+  border: none;
+  box-shadow: 
+    inset 4px 4px 8px rgba(163, 177, 198, 0.4),
+    inset -4px -4px 8px rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.neumorphism .btn-primary {
+  background: linear-gradient(135deg, #a0aec0, #718096);
+  box-shadow: 
+    6px 6px 12px rgba(163, 177, 198, 0.5),
+    -6px -6px 12px rgba(255, 255, 255, 0.5);
+}
+
+.dashboard.neumorphism .btn-secondary {
+  background: #e0e5ec;
+  color: #4a5568;
+  border: none;
+  box-shadow: 
+    6px 6px 12px rgba(163, 177, 198, 0.5),
+    -6px -6px 12px rgba(255, 255, 255, 0.5);
+}
+

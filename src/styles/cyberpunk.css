@@ -1,0 +1,231 @@
+/* Cyberpunk - 黑底＋霓虹＋赛博未来感 */
+.dashboard.cyberpunk {
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.85), rgba(10, 14, 39, 0.95)),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0, 255, 159, 0.03) 2px,
+      rgba(0, 255, 159, 0.03) 4px
+    );
+  background-color: #0a0e27;
+  color: #00ff9f;
+  font-family: 'Courier New', monospace;
+}
+
+.dashboard.cyberpunk .sidebar {
+  background: rgba(10, 14, 39, 0.95);
+  border-right: 2px solid #00ff9f;
+  box-shadow: 
+    0 0 30px rgba(0, 255, 159, 0.3),
+    inset -2px 0 20px rgba(0, 255, 159, 0.1);
+}
+
+.dashboard.cyberpunk .sidebar-header {
+  border-bottom: 2px solid #ff006e;
+  color: #00ff9f;
+  text-shadow: 
+    0 0 10px #00ff9f,
+    0 0 20px #00ff9f;
+  text-transform: uppercase;
+}
+
+.dashboard.cyberpunk .nav-item {
+  color: #00ff9f;
+  border-left: 3px solid transparent;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.dashboard.cyberpunk .nav-item:hover {
+  background: rgba(0, 255, 159, 0.1);
+  box-shadow: inset 4px 0 8px rgba(0, 255, 159, 0.2);
+  text-shadow: 0 0 10px #00ff9f;
+}
+
+.dashboard.cyberpunk .nav-item.active {
+  background: rgba(255, 0, 110, 0.15);
+  border-left-color: #ff006e;
+  box-shadow: 
+    inset 4px 0 12px rgba(255, 0, 110, 0.3),
+    0 0 20px rgba(255, 0, 110, 0.2);
+  text-shadow: 0 0 10px #ff006e;
+}
+
+.dashboard.cyberpunk .top-navbar {
+  background: rgba(10, 14, 39, 0.98);
+  border-bottom: 2px solid #00ff9f;
+  box-shadow: 0 0 20px rgba(0, 255, 159, 0.3);
+}
+
+.dashboard.cyberpunk .menu-toggle,
+.dashboard.cyberpunk .icon-btn {
+  color: #00ff9f;
+  border: 1px solid #00ff9f;
+  text-shadow: 0 0 5px #00ff9f;
+}
+
+.dashboard.cyberpunk .menu-toggle:hover,
+.dashboard.cyberpunk .icon-btn:hover {
+  background: rgba(0, 255, 159, 0.2);
+  box-shadow: 0 0 15px rgba(0, 255, 159, 0.5);
+}
+
+.dashboard.cyberpunk .navbar-search input {
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid #00ff9f;
+  color: #00ff9f;
+  box-shadow: 
+    inset 0 0 10px rgba(0, 255, 159, 0.2),
+    0 0 5px rgba(0, 255, 159, 0.3);
+}
+
+.dashboard.cyberpunk .navbar-search input::placeholder {
+  color: rgba(0, 255, 159, 0.5);
+}
+
+.dashboard.cyberpunk .user-avatar {
+  background: linear-gradient(135deg, #ff006e, #ffbe0b);
+  color: #000000;
+  border: 2px solid #00ff9f;
+  box-shadow: 0 0 20px rgba(255, 190, 11, 0.5);
+  font-weight: 700;
+}
+
+.dashboard.cyberpunk .stat-card {
+  background: rgba(10, 14, 39, 0.8);
+  border: 2px solid #00ff9f;
+  box-shadow: 
+    0 0 20px rgba(0, 255, 159, 0.3),
+    inset 0 0 20px rgba(0, 255, 159, 0.05);
+  position: relative;
+}
+
+.dashboard.cyberpunk .stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #00ff9f, transparent);
+  animation: scan 2s linear infinite;
+}
+
+@keyframes scan {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(200px); }
+}
+
+.dashboard.cyberpunk .stat-card:hover {
+  border-color: #ff006e;
+  box-shadow: 
+    0 0 30px rgba(255, 0, 110, 0.5),
+    inset 0 0 20px rgba(255, 0, 110, 0.1);
+}
+
+.dashboard.cyberpunk .chart-card,
+.dashboard.cyberpunk .table-section,
+.dashboard.cyberpunk .form-section {
+  background: rgba(10, 14, 39, 0.8);
+  border: 2px solid #00ff9f;
+  box-shadow: 0 0 20px rgba(0, 255, 159, 0.2);
+}
+
+.dashboard.cyberpunk .bar {
+  background: linear-gradient(180deg, #00ff9f, #00cc7f);
+  box-shadow: 
+    0 0 15px rgba(0, 255, 159, 0.6),
+    inset 0 -4px 8px rgba(0, 0, 0, 0.4);
+  border: 1px solid #00ff9f;
+}
+
+.dashboard.cyberpunk .bar:nth-child(even) {
+  background: linear-gradient(180deg, #ff006e, #cc0057);
+  box-shadow: 
+    0 0 15px rgba(255, 0, 110, 0.6),
+    inset 0 -4px 8px rgba(0, 0, 0, 0.4);
+  border-color: #ff006e;
+}
+
+.dashboard.cyberpunk .pie-segment {
+  background: radial-gradient(circle, #00ff9f, #00804f);
+  border: 3px solid #ff006e;
+  box-shadow: 
+    0 0 30px rgba(0, 255, 159, 0.6),
+    inset 0 0 20px rgba(0, 0, 0, 0.5);
+  color: #000000;
+  font-weight: 700;
+  text-shadow: 0 0 10px #00ff9f;
+}
+
+.dashboard.cyberpunk .back-button {
+  background: rgba(0, 0, 0, 0.6);
+  color: #00ff9f;
+  border: 2px solid #00ff9f;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  box-shadow: 0 0 15px rgba(0, 255, 159, 0.4);
+  text-shadow: 0 0 5px #00ff9f;
+}
+
+.dashboard.cyberpunk .back-button:hover {
+  background: rgba(0, 255, 159, 0.2);
+  box-shadow: 0 0 25px rgba(0, 255, 159, 0.6);
+}
+
+.dashboard.cyberpunk .form-group input,
+.dashboard.cyberpunk .form-group select,
+.dashboard.cyberpunk .form-group textarea {
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid #00ff9f;
+  color: #00ff9f;
+  box-shadow: inset 0 0 10px rgba(0, 255, 159, 0.2);
+}
+
+.dashboard.cyberpunk .form-group input:focus,
+.dashboard.cyberpunk .form-group select:focus,
+.dashboard.cyberpunk .form-group textarea:focus {
+  border-color: #ff006e;
+  box-shadow: 
+    inset 0 0 10px rgba(255, 0, 110, 0.2),
+    0 0 15px rgba(255, 0, 110, 0.4);
+}
+
+.dashboard.cyberpunk .btn-primary {
+  background: linear-gradient(135deg, #00ff9f, #00cc7f);
+  color: #000000;
+  border: 2px solid #00ff9f;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  box-shadow: 0 0 20px rgba(0, 255, 159, 0.5);
+}
+
+.dashboard.cyberpunk .btn-primary:hover {
+  box-shadow: 0 0 30px rgba(0, 255, 159, 0.8);
+}
+
+.dashboard.cyberpunk .btn-secondary {
+  background: rgba(0, 0, 0, 0.6);
+  color: #ff006e;
+  border: 2px solid #ff006e;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  box-shadow: 0 0 15px rgba(255, 0, 110, 0.4);
+}
+
+.dashboard.cyberpunk .btn-secondary:hover {
+  background: rgba(255, 0, 110, 0.2);
+  box-shadow: 0 0 25px rgba(255, 0, 110, 0.6);
+}
+
+.dashboard.cyberpunk h1,
+.dashboard.cyberpunk h3 {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 10px #00ff9f;
+}
+

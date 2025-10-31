@@ -1,0 +1,223 @@
+/* Japandi - 日式 + 北欧混合风 */
+.dashboard.japandi {
+  background: #f1ede9;
+  color: #454545;
+  font-family: 'Noto Sans', 'Helvetica', sans-serif;
+}
+
+.dashboard.japandi .sidebar {
+  background: #ffffff;
+  box-shadow: 2px 0 12px rgba(69, 69, 69, 0.08);
+  border-right: 1px solid rgba(141, 123, 104, 0.2);
+}
+
+.dashboard.japandi .sidebar-header {
+  border-bottom: 1px solid rgba(141, 123, 104, 0.3);
+  color: #8d7b68;
+  font-weight: 400;
+  padding: 2.5rem 2rem;
+  letter-spacing: 0.05em;
+}
+
+.dashboard.japandi .nav-item {
+  color: #454545;
+  border: none;
+  font-weight: 400;
+  padding: 1.25rem 2rem;
+}
+
+.dashboard.japandi .nav-item:hover {
+  background: rgba(201, 184, 163, 0.1);
+}
+
+.dashboard.japandi .nav-item.active {
+  background: rgba(141, 123, 104, 0.15);
+  color: #8d7b68;
+}
+
+.dashboard.japandi .top-navbar {
+  background: #ffffff;
+  border-bottom: 1px solid rgba(141, 123, 104, 0.2);
+  box-shadow: 0 2px 8px rgba(69, 69, 69, 0.05);
+}
+
+.dashboard.japandi .menu-toggle,
+.dashboard.japandi .icon-btn {
+  color: #8d7b68;
+  border-radius: 50%;
+}
+
+.dashboard.japandi .menu-toggle:hover,
+.dashboard.japandi .icon-btn:hover {
+  background: rgba(201, 184, 163, 0.15);
+}
+
+.dashboard.japandi .navbar-search input {
+  background: rgba(241, 237, 233, 0.6);
+  border: none;
+  border-bottom: 1px solid rgba(141, 123, 104, 0.3);
+  border-radius: 0;
+  color: #454545;
+  padding: 0.75rem 0;
+}
+
+.dashboard.japandi .navbar-search input::placeholder {
+  color: rgba(69, 69, 69, 0.5);
+}
+
+.dashboard.japandi .user-avatar {
+  background: 
+    linear-gradient(135deg, #a4907c, #8d7b68);
+  color: #ffffff;
+  border-radius: 50%;
+}
+
+.dashboard.japandi .page-content {
+  padding: 3rem 3rem;
+}
+
+.dashboard.japandi .stat-card {
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(69, 69, 69, 0.08);
+  border-radius: 8px;
+  border: 1px solid rgba(141, 123, 104, 0.15);
+  padding: 2.5rem 2rem;
+}
+
+.dashboard.japandi .stat-label {
+  font-size: 0.875rem;
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+.dashboard.japandi .stat-value {
+  font-size: 2.5rem;
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+.dashboard.japandi .stat-card:hover {
+  box-shadow: 0 6px 20px rgba(69, 69, 69, 0.12);
+}
+
+.dashboard.japandi .chart-card,
+.dashboard.japandi .table-section,
+.dashboard.japandi .form-section {
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(69, 69, 69, 0.08);
+  border-radius: 8px;
+  border: 1px solid rgba(141, 123, 104, 0.15);
+  padding: 2.5rem 2rem;
+}
+
+.dashboard.japandi .bar {
+  background: 
+    linear-gradient(180deg, #a4907c, #8d7b68);
+  border-radius: 4px 4px 0 0;
+}
+
+.dashboard.japandi .pie-segment {
+  background: 
+    linear-gradient(135deg, #a4907c, #8d7b68, #c9b8a3);
+  border: none;
+  border-radius: 50%;
+  color: #ffffff;
+  font-weight: 400;
+}
+
+.dashboard.japandi .back-button {
+  background: transparent;
+  color: #8d7b68;
+  border: 1px solid #c9b8a3;
+  border-radius: 4px;
+  font-weight: 400;
+  padding: 0.875rem 2rem;
+}
+
+.dashboard.japandi .back-button:hover {
+  background: rgba(164, 144, 124, 0.1);
+}
+
+.dashboard.japandi .form-group label {
+  font-size: 0.875rem;
+  font-weight: 400;
+  opacity: 0.7;
+  margin-bottom: 0.75rem;
+}
+
+.dashboard.japandi .form-group input,
+.dashboard.japandi .form-group select,
+.dashboard.japandi .form-group textarea {
+  background: rgba(241, 237, 233, 0.5);
+  border: none;
+  border-bottom: 1px solid rgba(141, 123, 104, 0.3);
+  border-radius: 0;
+  color: #454545;
+  padding: 0.875rem 0;
+  font-weight: 400;
+}
+
+.dashboard.japandi .form-group input:focus,
+.dashboard.japandi .form-group select:focus,
+.dashboard.japandi .form-group textarea:focus {
+  border-bottom-color: #8d7b68;
+  background: rgba(241, 237, 233, 0.8);
+}
+
+.dashboard.japandi .btn-primary {
+  background: 
+    linear-gradient(135deg, #8d7b68, #a4907c);
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-weight: 400;
+  padding: 0.875rem 2.5rem;
+}
+
+.dashboard.japandi .btn-primary:hover {
+  background: 
+    linear-gradient(135deg, #7d6b58, #948070);
+}
+
+.dashboard.japandi .btn-secondary {
+  background: transparent;
+  color: #8d7b68;
+  border: 1px solid #c9b8a3;
+  border-radius: 4px;
+  font-weight: 400;
+  padding: 0.875rem 2.5rem;
+}
+
+.dashboard.japandi .btn-secondary:hover {
+  background: rgba(164, 144, 124, 0.1);
+}
+
+.dashboard.japandi h1 {
+  font-size: 2.5rem;
+  font-weight: 300;
+  line-height: 1.2;
+  color: #8d7b68;
+}
+
+.dashboard.japandi h3 {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #8d7b68;
+}
+
+.dashboard.japandi .data-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.dashboard.japandi .data-table th,
+.dashboard.japandi .data-table td {
+  border-bottom: 1px solid rgba(141, 123, 104, 0.1);
+  padding: 1.25rem 1rem;
+}
+
+.dashboard.japandi .data-table th {
+  font-weight: 400;
+  opacity: 0.7;
+}
+

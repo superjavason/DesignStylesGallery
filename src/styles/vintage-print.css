@@ -1,0 +1,187 @@
+/* Vintage Print - 旧印刷风格 */
+.dashboard.vintage-print {
+  background: 
+    repeating-linear-gradient(
+      0deg,
+      #f2e9e4,
+      #f2e9e4 2px,
+      #e8dfd8 2px,
+      #e8dfd8 4px
+    );
+  color: #4a4e69;
+  font-family: 'Georgia', serif;
+}
+
+.dashboard.vintage-print .sidebar {
+  background: 
+    linear-gradient(180deg, rgba(201, 173, 167, 0.8), rgba(154, 140, 152, 0.9)),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 1px,
+      rgba(74, 78, 105, 0.05) 1px,
+      rgba(74, 78, 105, 0.05) 2px
+    );
+  box-shadow: 
+    inset -4px 0 8px rgba(0, 0, 0, 0.2),
+    4px 0 12px rgba(0, 0, 0, 0.15);
+  border-right: 1px solid rgba(74, 78, 105, 0.3);
+}
+
+.dashboard.vintage-print .sidebar-header {
+  border-bottom: 2px solid rgba(74, 78, 105, 0.3);
+  color: #22223b;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.dashboard.vintage-print .nav-item {
+  color: #22223b;
+  border: none;
+  font-weight: 500;
+}
+
+.dashboard.vintage-print .nav-item:hover {
+  background: rgba(201, 173, 167, 0.5);
+  box-shadow: inset 0 0 8px rgba(74, 78, 105, 0.2);
+}
+
+.dashboard.vintage-print .nav-item.active {
+  background: rgba(201, 173, 167, 0.7);
+  box-shadow: inset 0 0 10px rgba(74, 78, 105, 0.3);
+}
+
+.dashboard.vintage-print .top-navbar {
+  background: 
+    linear-gradient(180deg, #c9ada7, #9a8c98);
+  border-bottom: 2px solid #4a4e69;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  color: #22223b;
+}
+
+.dashboard.vintage-print .menu-toggle,
+.dashboard.vintage-print .icon-btn {
+  color: #22223b;
+  background: rgba(242, 233, 228, 0.6);
+  border: 1px solid rgba(74, 78, 105, 0.3);
+}
+
+.dashboard.vintage-print .menu-toggle:hover,
+.dashboard.vintage-print .icon-btn:hover {
+  background: rgba(242, 233, 228, 0.9);
+}
+
+.dashboard.vintage-print .navbar-search input {
+  background: rgba(242, 233, 228, 0.8);
+  border: 1px solid rgba(74, 78, 105, 0.3);
+  color: #4a4e69;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard.vintage-print .user-avatar {
+  background: 
+    radial-gradient(circle, #9a8c98, #4a4e69);
+  color: #f2e9e4;
+  border: 2px solid #22223b;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.dashboard.vintage-print .stat-card {
+  background: 
+    linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(242, 233, 228, 0.9));
+  box-shadow: 
+    0 4px 8px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(74, 78, 105, 0.2);
+  position: relative;
+}
+
+.dashboard.vintage-print .stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 10px,
+      rgba(74, 78, 105, 0.02) 10px,
+      rgba(74, 78, 105, 0.02) 11px
+    );
+  pointer-events: none;
+}
+
+.dashboard.vintage-print .chart-card,
+.dashboard.vintage-print .table-section,
+.dashboard.vintage-print .form-section {
+  background: 
+    linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(242, 233, 228, 0.9));
+  box-shadow: 
+    0 4px 8px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(74, 78, 105, 0.2);
+}
+
+.dashboard.vintage-print .bar {
+  background: 
+    linear-gradient(180deg, #c9ada7, #9a8c98);
+  box-shadow: 
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    2px 2px 6px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(74, 78, 105, 0.3);
+}
+
+.dashboard.vintage-print .pie-segment {
+  background: 
+    radial-gradient(circle, #c9ada7, #9a8c98);
+  border: 2px solid #4a4e69;
+  box-shadow: 
+    inset -4px -4px 8px rgba(0, 0, 0, 0.2),
+    inset 4px 4px 8px rgba(255, 255, 255, 0.2);
+  color: #22223b;
+  font-weight: 600;
+}
+
+.dashboard.vintage-print .back-button {
+  background: 
+    linear-gradient(180deg, #c9ada7, #9a8c98);
+  color: #22223b;
+  border: 1px solid #4a4e69;
+  box-shadow: 
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    0 3px 6px rgba(0, 0, 0, 0.2);
+  font-weight: 600;
+}
+
+.dashboard.vintage-print .form-group input,
+.dashboard.vintage-print .form-group select,
+.dashboard.vintage-print .form-group textarea {
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(74, 78, 105, 0.3);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+  color: #4a4e69;
+}
+
+.dashboard.vintage-print .btn-primary {
+  background: 
+    linear-gradient(180deg, #9a8c98, #4a4e69);
+  color: #f2e9e4;
+  border: 1px solid #22223b;
+  box-shadow: 
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 3px 6px rgba(0, 0, 0, 0.2);
+  font-weight: 600;
+}
+
+.dashboard.vintage-print .btn-secondary {
+  background: rgba(242, 233, 228, 0.9);
+  color: #4a4e69;
+  border: 2px solid #9a8c98;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  font-weight: 600;
+}
+
